@@ -1,0 +1,49 @@
+import { Link } from "wouter";
+
+export function Footer() {
+  return (
+    <footer className="bg-black border-t border-white/5 py-20">
+      <div className="container mx-auto px-6">
+        <div className="grid grid-cols-1 md:grid-cols-4 gap-12">
+          <div className="col-span-1 md:col-span-2">
+            <Link href="/">
+              <a className="text-2xl font-serif font-bold text-white mb-6 block">
+                AETHER<span className="text-white/40">.AI</span>
+              </a>
+            </Link>
+            <p className="text-white/40 max-w-md font-light">
+              Redefining the intersection of artificial intelligence and human enterprise. 
+              We build the systems that power tomorrow's industry leaders.
+            </p>
+          </div>
+          
+          <div>
+            <h4 className="text-white font-medium mb-6 tracking-wide">Sitemap</h4>
+            <ul className="space-y-4">
+              <li><Link href="/"><a className="text-white/60 hover:text-white transition-colors text-sm">Concierge</a></Link></li>
+              <li><Link href="/solutions"><a className="text-white/60 hover:text-white transition-colors text-sm">Solutions</a></Link></li>
+              <li><Link href="/book"><a className="text-white/60 hover:text-white transition-colors text-sm">Inquire</a></Link></li>
+            </ul>
+          </div>
+          
+          <div>
+            <h4 className="text-white font-medium mb-6 tracking-wide">Connect</h4>
+            <ul className="space-y-4">
+              <li><a href="#" className="text-white/60 hover:text-white transition-colors text-sm">Twitter / X</a></li>
+              <li><a href="#" className="text-white/60 hover:text-white transition-colors text-sm">LinkedIn</a></li>
+              <li><a href="#" className="text-white/60 hover:text-white transition-colors text-sm">hello@aether.ai</a></li>
+            </ul>
+          </div>
+        </div>
+        
+        <div className="mt-20 pt-8 border-t border-white/5 flex flex-col md:flex-row justify-between items-center text-white/20 text-xs">
+          <p>&copy; 2025 Aether AI Consultancy. All rights reserved.</p>
+          <div className="flex space-x-6 mt-4 md:mt-0">
+            <a href="#" className="hover:text-white/40">Privacy Policy</a>
+            <a href="#" className="hover:text-white/40">Terms of Service</a>
+          </div>
+        </div>
+      </div>
+    </footer>
+  );
+}
