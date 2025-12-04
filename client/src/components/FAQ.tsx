@@ -22,6 +22,18 @@ const faqs = [
   {
     question: "Do I need a technical team to manage these solutions?",
     answer: "No. We build 'Day 2' operations in mind. You receive a fully managed solution with intuitive dashboards. We also offer ongoing maintenance packages to ensure your agents evolve alongside your business."
+  },
+  {
+    question: "Can you integrate with our legacy software?",
+    answer: "Absolutely. We specialize in bridging the gap between modern AI and legacy systems. Whether you use on-premise ERPs, specialized legal practice management software, or custom EHRs, we build secure API layers or RPA wrappers to ensure seamless interoperability."
+  },
+  {
+    question: "Are your healthcare and legal solutions compliant?",
+    answer: "Compliance is non-negotiable. Our architecture is designed from the ground up to meet HIPAA, GDPR, and SOC2 requirements. We ensure data sanitization, audit logging, and role-based access control are embedded in every solution we deploy."
+  },
+  {
+    question: "What kind of ROI can we typically expect?",
+    answer: "While results vary by use case, our partners typically see a 40-60% reduction in manual processing time within the first quarter. For high-volume workflows like claims processing or lead qualification, ROI is often realized in under 6 months through reclaimed labor hours and increased throughput."
   }
 ];
 
