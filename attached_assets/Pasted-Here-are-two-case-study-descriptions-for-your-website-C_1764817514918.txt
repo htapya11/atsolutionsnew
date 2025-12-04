@@ -1,0 +1,24 @@
+Here are two case study descriptions for your website:
+
+Case Study 1: Solo Law Practice | Attorney Referral Automation
+Industry: Legal Services
+A New Jersey solo practitioner specializing in consumer fraud, personal injury, and landlord-tenant law was spending 20 to 30 minutes daily on manual lead generation research. Their most effective client acquisition channel was attorney referrals, which converted at 25%, but scaling this process manually was unsustainable.
+We built an AI-powered referral network system that scans attorney databases, scores potential referral sources based on 50+ signals including practice area compatibility and workload indicators, and generates hyper-personalized outreach emails. The attorney reviews and approves all communications before they send, maintaining full control while eliminating hours of research.
+Projected Impact:
+
+15 to 20 hours saved monthly on lead generation
+5x increase in outreach volume without additional time investment
+5+ new warm referral relationships per month
+$1,500+ in additional monthly recurring revenue
+
+
+Case Study 2: Physical Therapy Practice | Claims Processing Automation
+Industry: Healthcare
+A growing physical therapy practice processing hundreds of insurance claims monthly was experiencing a 15% denial rate. This translated to roughly $34,000 in annual revenue leakage from claims that should have been paid. Staff were spending significant time on manual claim submissions, follow-ups, and appeals.
+We developed an intelligent claims automation system that validates claims before submission, flags potential issues, automates follow-up sequences for pending claims, and tracks denial patterns to prevent recurring errors. The system integrates with their existing workflow while maintaining full HIPAA compliance through secure, self-hosted infrastructure.
+Projected Impact:
+
+Significant reduction in claim denial rates
+Recovery of previously leaked revenue
+Staff time redirected from administrative tasks to patient care
+Scalable foundation supporting practice growth from 220 to 1,000+ weekly appointments

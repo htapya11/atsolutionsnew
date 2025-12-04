@@ -1,6 +1,7 @@
 import { Navigation } from "@/components/Navigation";
 import { Hero } from "@/components/Hero";
 import { Services } from "@/components/Services";
+import { CaseStudies } from "@/components/CaseStudies";
 import { Methodology } from "@/components/Methodology";
 import { Team } from "@/components/Team";
 import { Footer } from "@/components/Footer";
@@ -14,6 +15,7 @@ export function Home() {
       <Navigation />
       <Hero />
       <Services />
+      <CaseStudies />
       <Methodology />
       <Team />
       
