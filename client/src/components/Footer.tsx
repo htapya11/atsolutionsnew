@@ -38,10 +38,10 @@ export function Footer() {
         </div>
         
         <div className="mt-20 pt-8 border-t border-white/5 flex flex-col md:flex-row justify-between items-center text-white/40 text-xs">
-          <p>&copy; 2025 A&T Solutions. All rights reserved.</p>
+          <p>&copy; 2026 A&T AI Solutions LLC. All rights reserved.</p>
           <div className="flex space-x-6 mt-4 md:mt-0">
-            <a href="#" className="hover:text-white/60">Privacy Policy</a>
-            <a href="#" className="hover:text-white/60">Terms of Service</a>
+            <Link href="/privacy"><a className="hover:text-white/60">Privacy Policy</a></Link>
+            <Link href="/terms"><a className="hover:text-white/60">Terms of Service</a></Link>
           </div>
         </div>
       </div>
