@@ -1,7 +1,7 @@
 import { motion } from "framer-motion";
 import { Card, CardContent } from "@/components/ui/card";
-import { Dialog, DialogContent, DialogHeader, DialogTitle, DialogTrigger, DialogDescription } from "@/components/ui/dialog";
-import { ArrowUpRight, Clock, TrendingUp, Users, Activity, Plus } from "lucide-react";
+import { Dialog, DialogContent, DialogHeader, DialogTitle, DialogTrigger, DialogDescription, DialogClose } from "@/components/ui/dialog";
+import { ArrowUpRight, Clock, TrendingUp, Users, Activity, Plus, X } from "lucide-react";
 import legalImg from "@assets/generated_images/abstract_legal_scale_concept.png";
 import medicalImg from "@assets/generated_images/abstract_medical_data_flow.png";
 
@@ -94,7 +94,11 @@ export function CaseStudies() {
                 </motion.div>
               </DialogTrigger>
 
-              <DialogContent className="max-w-4xl bg-background border-white/10 p-0 overflow-hidden gap-0 max-h-[90vh] overflow-y-auto">
+              <DialogContent className="max-w-4xl bg-background border-white/10 p-0 overflow-hidden gap-0 max-h-[90vh] overflow-y-auto [&>button]:hidden">
+                <DialogClose className="absolute right-4 top-4 z-50 p-2 rounded-full bg-black/50 text-white/80 hover:bg-white hover:text-black transition-all backdrop-blur-sm ring-offset-background focus:outline-none focus:ring-2 focus:ring-ring focus:ring-offset-2">
+                  <X className="h-5 w-5" />
+                  <span className="sr-only">Close</span>
+                </DialogClose>
                 <div className="flex flex-col lg:flex-row h-full">
                   {/* Modal Image Side */}
                   <div className="w-full lg:w-1/3 relative h-48 lg:h-auto">
