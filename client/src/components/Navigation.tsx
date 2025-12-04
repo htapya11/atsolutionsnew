@@ -41,7 +41,7 @@ export function Navigation() {
             </a>
           </Link>
           <Link href="/book">
-            <Button variant="outline" className="border-white/20 bg-transparent text-white hover:bg-white hover:text-black transition-all duration-300 font-sans tracking-wide">
+            <Button variant="outline" className="border-white/20 bg-transparent text-white hover:bg-white hover:text-black transition-all duration-300 font-sans tracking-wide shimmer-btn">
               Inquire
             </Button>
           </Link>

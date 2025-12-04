@@ -123,11 +123,42 @@
     mix-blend-mode: overlay;
     opacity: 0.7;
   }
+  /* Smooth Scrolling */
+  html {
+    scroll-behavior: smooth;
+  }
 }
 
 @layer utilities {
   .glass-card {
     @apply bg-black/40 backdrop-blur-md border border-white/10 shadow-xl;
+  }
+  
+  .shimmer-btn {
+    position: relative;
+    overflow: hidden;
+  }
+  
+  .shimmer-btn::after {
+    content: '';
+    position: absolute;
+    top: 0;
+    left: -100%;
+    width: 50%;
+    height: 100%;
+    background: linear-gradient(
+      to right,
+      rgba(255, 255, 255, 0) 0%,
+      rgba(255, 255, 255, 0.3) 50%,
+      rgba(255, 255, 255, 0) 100%
+    );
+    transform: skewX(-25deg);
+    animation: shimmer 6s infinite;
+  }
+  
+  @keyframes shimmer {
+    0%, 100% { left: -100%; }
+    10%, 90% { left: 200%; } /* Pause between shimmers */
   }
   
   .text-balance {

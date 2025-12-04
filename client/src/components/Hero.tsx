@@ -35,7 +35,14 @@ export function Hero() {
           className="text-5xl md:text-7xl lg:text-8xl font-serif font-medium tracking-tight text-white mb-6 text-balance"
         >
           Elevation through <br />
-          <span className="text-white/50 italic">Intelligence</span>
+          <motion.span 
+            initial={{ opacity: 0, filter: "blur(10px)" }}
+            animate={{ opacity: 1, filter: "blur(0px)" }}
+            transition={{ duration: 1.2, delay: 1 }}
+            className="text-white/50 italic inline-block"
+          >
+            Intelligence
+          </motion.span>
         </motion.h1>
 
         <motion.p
@@ -55,7 +62,7 @@ export function Hero() {
           className="flex flex-col sm:flex-row items-center justify-center gap-4"
         >
           <Link href="/book">
-            <Button size="lg" className="min-w-[180px] bg-white text-black hover:bg-gray-200 transition-colors rounded-none text-base h-12">
+            <Button size="lg" className="min-w-[180px] bg-white text-black hover:bg-gray-200 transition-colors rounded-none text-base h-12 shimmer-btn">
               Start Integration
             </Button>
           </Link>
