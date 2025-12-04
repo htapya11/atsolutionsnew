@@ -5,25 +5,6 @@ import saifImg from "@assets/saif_1764815570225.jpg";
 
 const team = [
   {
-    name: "Huzefa Tapya",
-    role: "Co-Founder",
-    education: "B.S. Computer Science, Rutgers",
-    bio: "Huzefa is a passionate technologist with expertise in building AI-powered solutions. With a strong background in computer science from Rutgers University, he specializes in creating intelligent agents and full-stack applications that solve real business problems.",
-    skills: ["AI Agents", "Full-Stack", "Python/JS", "LangChain", "FastAPI"],
-    image: huzefaImg,
-    expertise: [
-      "Led development of multiple AI automation systems for SMBs",
-      "Expert in LangChain and modern AI frameworks",
-      "Built scalable backend systems using FastAPI and Python",
-      "Full-stack developer proficient in modern web technologies"
-    ],
-    links: {
-      linkedin: "#",
-      github: "#",
-      email: "mailto:huzefa@atsolutions.ai"
-    }
-  },
-  {
     name: "Saif Abbas",
     role: "Co-Founder",
     education: "B.S. Data Science & Finance, Rutgers",
@@ -40,6 +21,25 @@ const team = [
       linkedin: "#",
       github: "#",
       email: "mailto:saif@atsolutions.ai"
+    }
+  },
+  {
+    name: "Huzefa Tapya",
+    role: "Co-Founder",
+    education: "B.S. Computer Science, Rutgers",
+    bio: "Huzefa is a passionate technologist with expertise in building AI-powered solutions. With a strong background in computer science from Rutgers University, he specializes in creating intelligent agents and full-stack applications that solve real business problems.",
+    skills: ["AI Agents", "Full-Stack", "Python/JS", "LangChain", "FastAPI"],
+    image: huzefaImg,
+    expertise: [
+      "Led development of multiple AI automation systems for SMBs",
+      "Expert in LangChain and modern AI frameworks",
+      "Built scalable backend systems using FastAPI and Python",
+      "Full-stack developer proficient in modern web technologies"
+    ],
+    links: {
+      linkedin: "#",
+      github: "#",
+      email: "mailto:huzefa@atsolutions.ai"
     }
   }
 ];
