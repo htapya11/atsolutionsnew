@@ -29,7 +29,7 @@ export function Methodology() {
       <div className="container mx-auto px-6">
         <div className="mb-20 text-center md:text-left">
           <span className="text-xs font-mono uppercase tracking-widest text-white/40 mb-4 block">Our Process</span>
-          <h2 className="text-4xl md:text-5xl font-serif text-white">The Aether Methodology</h2>
+          <h2 className="text-4xl md:text-5xl font-serif text-white">The A&T Methodology</h2>
         </div>
 
         <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-12 relative">

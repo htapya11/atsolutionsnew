@@ -22,7 +22,7 @@ export function Booking() {
               </div>
               <div>
                 <h3 className="text-sm font-mono uppercase tracking-widest text-white/40 mb-2">Contact</h3>
-                <p className="text-xl">hello@aether.ai</p>
+                <p className="text-xl">hello@atsolutions.ai</p>
               </div>
             </div>
           </div>
