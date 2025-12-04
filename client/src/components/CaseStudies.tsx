@@ -6,20 +6,6 @@ import medicalImg from "@assets/generated_images/abstract_medical_data_flow.png"
 
 const cases = [
   {
-    title: "Solo Law Practice",
-    subtitle: "Attorney Referral Automation",
-    industry: "Legal Services",
-    problem: "A NJ solo practitioner was spending 20-30 minutes daily on manual lead generation research. Their most effective channel (attorney referrals) converted at 25%, but scaling manually was unsustainable.",
-    solution: "We built an AI referral network system that scans databases, scores potential sources based on 50+ signals (practice area, workload), and generates hyper-personalized outreach emails for review.",
-    impact: [
-      { label: "Hours Saved Monthly", value: "15-20", icon: Clock },
-      { label: "Outreach Volume", value: "5x", icon: TrendingUp },
-      { label: "Monthly Revenue", value: "+$1.5k", icon: ArrowUpRight }
-    ],
-    image: legalImg,
-    tags: ["Automation", "Lead Gen", "NLP"]
-  },
-  {
     title: "Physical Therapy Practice",
     subtitle: "Claims Processing Automation",
     industry: "Healthcare",
@@ -32,6 +18,20 @@ const cases = [
     ],
     image: medicalImg,
     tags: ["HIPAA", "Revenue Cycle", "Validation"]
+  },
+  {
+    title: "Solo Law Practice",
+    subtitle: "Attorney Referral Automation",
+    industry: "Legal Services",
+    problem: "A NJ solo practitioner was spending 20-30 minutes daily on manual lead generation research. Their most effective channel (attorney referrals) converted at 25%, but scaling manually was unsustainable.",
+    solution: "We built an AI referral network system that scans databases, scores potential sources based on 50+ signals (practice area, workload), and generates hyper-personalized outreach emails for review.",
+    impact: [
+      { label: "Hours Saved Monthly", value: "15-20", icon: Clock },
+      { label: "Outreach Volume", value: "5x", icon: TrendingUp },
+      { label: "Monthly Revenue", value: "+$1.5k", icon: ArrowUpRight }
+    ],
+    image: legalImg,
+    tags: ["Automation", "Lead Gen", "NLP"]
   }
 ];
 
