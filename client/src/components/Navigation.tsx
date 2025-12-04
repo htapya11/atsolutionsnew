@@ -50,6 +50,11 @@ export function Navigation() {
                 Solutions
               </a>
             </Link>
+            <Link href="/articles">
+              <a className={cn("text-sm font-medium transition-colors hover:text-white", location === "/articles" ? "text-white" : "text-white/60")}>
+                Insights
+              </a>
+            </Link>
             <Link href="/book">
               <Button variant="outline" className="border-white/20 bg-transparent text-white hover:bg-white hover:text-black transition-all duration-300 font-sans tracking-wide shimmer-btn">
                 Inquire
@@ -86,6 +91,11 @@ export function Navigation() {
               <Link href="/solutions">
                 <a className={cn("text-2xl font-serif font-medium transition-colors", location === "/solutions" ? "text-white" : "text-white/60")}>
                   Solutions
+                </a>
+              </Link>
+              <Link href="/articles">
+                <a className={cn("text-2xl font-serif font-medium transition-colors", location === "/articles" ? "text-white" : "text-white/60")}>
+                  Insights
                 </a>
               </Link>
               <div className="w-16 h-[1px] bg-white/10 my-4"></div>

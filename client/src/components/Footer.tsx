@@ -22,6 +22,7 @@ export function Footer() {
             <ul className="space-y-4">
               <li><Link href="/"><a className="text-white/60 hover:text-white transition-colors text-sm">Concierge</a></Link></li>
               <li><Link href="/solutions"><a className="text-white/60 hover:text-white transition-colors text-sm">Solutions</a></Link></li>
+              <li><Link href="/articles"><a className="text-white/60 hover:text-white transition-colors text-sm">Insights</a></Link></li>
               <li><Link href="/book"><a className="text-white/60 hover:text-white transition-colors text-sm">Inquire</a></Link></li>
             </ul>
           </div>
