@@ -31,7 +31,7 @@ export function Footer() {
             <ul className="space-y-4">
               <li><a href="#" className="text-white/60 hover:text-white transition-colors text-sm">Twitter / X</a></li>
               <li><a href="#" className="text-white/60 hover:text-white transition-colors text-sm">LinkedIn</a></li>
-              <li><a href="#" className="text-white/60 hover:text-white transition-colors text-sm">hello@atsolutions.ai</a></li>
+              <li><a href="mailto:saif@atsolutionsai.com" className="text-white/60 hover:text-white transition-colors text-sm">saif@atsolutionsai.com</a></li>
             </ul>
           </div>
         </div>
