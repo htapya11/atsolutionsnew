@@ -1,8 +1,8 @@
 import { motion } from "framer-motion";
 import { Card, CardContent, CardHeader, CardTitle } from "@/components/ui/card";
 import { ArrowUpRight, Clock, TrendingUp, Users, Activity } from "lucide-react";
-import legalImg from "@assets/generated_images/Abstract_legal_scale_concept_a1b2c3d4.png";
-import medicalImg from "@assets/generated_images/Abstract_medical_data_flow_e5f6g7h8.png";
+import legalImg from "@assets/generated_images/abstract_legal_scale_concept.png";
+import medicalImg from "@assets/generated_images/abstract_medical_data_flow.png";
 
 const cases = [
   {
