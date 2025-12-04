@@ -4,6 +4,7 @@ import { Services } from "@/components/Services";
 import { CaseStudies } from "@/components/CaseStudies";
 import { Methodology } from "@/components/Methodology";
 import { Team } from "@/components/Team";
+import { FAQ } from "@/components/FAQ";
 import { Footer } from "@/components/Footer";
 import { motion } from "framer-motion";
 import { ArrowRight } from "lucide-react";
@@ -18,6 +19,7 @@ export function Home() {
       <CaseStudies />
       <Methodology />
       <Team />
+      <FAQ />
       
       <section className="py-32 bg-black/50 border-t border-white/5">
         <div className="container mx-auto px-6 text-center">
