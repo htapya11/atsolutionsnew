@@ -56,7 +56,7 @@ export function Services() {
                   <img 
                     src={service.image} 
                     alt={service.title}
-                    className="w-full h-full object-cover transform group-hover:scale-105 transition-transform duration-700 ease-out"
+                    className="w-full h-full object-cover transform grayscale group-hover:grayscale-0 group-hover:scale-105 transition-all duration-700 ease-out"
                   />
                   <div className="absolute bottom-4 left-4 z-20">
                     <span className="text-xs font-mono uppercase tracking-wider text-white/80 border border-white/20 px-2 py-1 rounded-full backdrop-blur-sm">
