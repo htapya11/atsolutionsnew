@@ -46,7 +46,7 @@ const team = [
 
 export function Team() {
   return (
-    <section className="py-32 bg-background relative overflow-hidden">
+    <section className="py-20 bg-background relative overflow-hidden">
       {/* Decorative background elements */}
       <div className="absolute top-0 left-0 w-full h-full overflow-hidden pointer-events-none">
         <div className="absolute top-1/4 -right-64 w-96 h-96 bg-white/5 rounded-full blur-3xl"></div>

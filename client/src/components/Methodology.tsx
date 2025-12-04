@@ -47,7 +47,7 @@ const steps = [
 
 export function Methodology() {
   return (
-    <section className="py-32 bg-background border-t border-white/5 relative overflow-hidden">
+    <section className="py-20 bg-background border-t border-white/5 relative overflow-hidden">
       {/* Background Ambient Glow */}
       <div className="absolute top-1/2 left-1/2 -translate-x-1/2 -translate-y-1/2 w-full max-w-7xl h-96 bg-blue-900/5 blur-[100px] rounded-full pointer-events-none"></div>
 

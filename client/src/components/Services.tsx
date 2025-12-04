@@ -27,7 +27,7 @@ const services = [
 
 export function Services() {
   return (
-    <section className="py-32 bg-background relative overflow-hidden">
+    <section className="py-20 bg-background relative overflow-hidden">
       <div className="container mx-auto px-6">
         <div className="flex flex-col md:flex-row justify-between items-end mb-20">
           <div className="max-w-xl">

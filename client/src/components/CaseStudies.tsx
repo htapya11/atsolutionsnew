@@ -38,7 +38,7 @@ const cases = [
 
 export function CaseStudies() {
   return (
-    <section className="py-32 bg-background relative overflow-hidden border-t border-white/5">
+    <section className="py-20 bg-background relative overflow-hidden border-t border-white/5">
       <div className="container mx-auto px-6 relative z-10">
         <div className="mb-20 text-center md:text-left flex flex-col md:flex-row justify-between items-end">
           <div>

@@ -23,7 +23,7 @@ export function Home() {
       <Team />
       <FAQ />
       
-      <section className="py-32 bg-black/50 border-t border-white/5">
+      <section className="py-20 bg-black/50 border-t border-white/5">
         <div className="container mx-auto px-6 text-center">
           <h2 className="text-3xl md:text-5xl font-serif text-white mb-8">Ready to elevate your operations?</h2>
           <p className="text-white/60 max-w-2xl mx-auto mb-12 text-lg font-light">
