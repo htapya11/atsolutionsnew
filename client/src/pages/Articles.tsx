@@ -9,17 +9,17 @@ const upcomingArticles = [
   {
     category: "Strategic Vision",
     title: "The Algorithmic Enterprise: Beyond Efficiency",
-    date: "Coming Oct 2025"
+    date: "Coming Jan 2026"
   },
   {
     category: "Technical Deep Dive",
     title: "Sovereign AI: The Case for Private Models",
-    date: "Coming Nov 2025"
+    date: "Coming Feb 2026"
   },
   {
     category: "Intelligence",
     title: "The Data Stream as a Strategic Asset",
-    date: "Coming Dec 2025"
+    date: "Coming March 2026"
   }
 ];
 
