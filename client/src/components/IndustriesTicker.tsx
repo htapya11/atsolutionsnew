@@ -1,15 +1,17 @@
 import { motion } from "framer-motion";
-import { Briefcase, Building2, Scale, Stethoscope, Truck, ShoppingBag, Wallet, LineChart } from "lucide-react";
+import { Briefcase, Building2, Scale, Stethoscope, Truck, ShoppingBag, Calculator, Zap, Droplet, Thermometer, Hammer } from "lucide-react";
 
 const industries = [
   { name: "Legal", icon: Scale },
   { name: "Healthcare", icon: Stethoscope },
-  { name: "Finance", icon: LineChart },
+  { name: "Accounting", icon: Calculator },
   { name: "Real Estate", icon: Building2 },
   { name: "Logistics", icon: Truck },
+  { name: "Plumbing", icon: Droplet },
+  { name: "HVAC", icon: Thermometer },
+  { name: "Electrical", icon: Zap },
+  { name: "General Contracting", icon: Hammer },
   { name: "E-Commerce", icon: ShoppingBag },
-  { name: "Corporate", icon: Briefcase },
-  { name: "FinTech", icon: Wallet },
 ];
 
 export function IndustriesTicker() {
