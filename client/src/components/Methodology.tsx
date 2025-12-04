@@ -28,7 +28,7 @@ export function Methodology() {
     <section className="py-32 bg-background border-t border-white/5 relative">
       <div className="container mx-auto px-6">
         <div className="mb-20 text-center md:text-left">
-          <span className="text-xs font-mono uppercase tracking-widest text-white/40 mb-4 block">Our Process</span>
+          <span className="text-xs font-mono uppercase tracking-widest text-white/60 mb-4 block">Our Process</span>
           <h2 className="text-4xl md:text-5xl font-serif text-white">The A&T Methodology</h2>
         </div>
 

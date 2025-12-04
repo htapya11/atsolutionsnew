@@ -5,6 +5,7 @@ import { Services } from "@/components/Services";
 import { CaseStudies } from "@/components/CaseStudies";
 import { Methodology } from "@/components/Methodology";
 import { Team } from "@/components/Team";
+import { ThoughtLeadership } from "@/components/ThoughtLeadership";
 import { FAQ } from "@/components/FAQ";
 import { Footer } from "@/components/Footer";
 import { motion } from "framer-motion";
@@ -21,6 +22,7 @@ export function Home() {
       <CaseStudies />
       <Methodology />
       <Team />
+      <ThoughtLeadership />
       <FAQ />
       
       <section className="py-32 bg-black/50 border-t border-white/5">

@@ -59,7 +59,7 @@ export function Team() {
             initial={{ opacity: 0, y: 10 }}
             whileInView={{ opacity: 1, y: 0 }}
             viewport={{ once: true }}
-            className="text-xs font-mono uppercase tracking-widest text-white/40 mb-4 block"
+            className="text-xs font-mono uppercase tracking-widest text-white/60 mb-4 block"
           >
             Leadership
           </motion.span>
@@ -100,8 +100,8 @@ export function Team() {
                   <div className="md:w-3/5 p-8 flex flex-col">
                     <div className="mb-6">
                       <h3 className="text-2xl font-serif text-white mb-1">{member.name}</h3>
-                      <p className="text-white/60 font-mono text-sm mb-2">{member.role}</p>
-                      <p className="text-white/40 text-xs tracking-wide">{member.education}</p>
+                      <p className="text-white/70 font-mono text-sm mb-2">{member.role}</p>
+                      <p className="text-white/60 text-xs tracking-wide">{member.education}</p>
                     </div>
 
                     <p className="text-white/70 text-sm leading-relaxed mb-6 font-light">
@@ -121,13 +121,13 @@ export function Team() {
 
                     <div className="mt-auto pt-6 border-t border-white/5 flex justify-between items-center">
                       <div className="flex space-x-4">
-                        <a href={member.links.linkedin} className="text-white/40 hover:text-white transition-colors">
+                        <a href={member.links.linkedin} className="text-white/60 hover:text-white transition-colors">
                           <Linkedin size={18} strokeWidth={1.5} />
                         </a>
-                        <a href={member.links.github} className="text-white/40 hover:text-white transition-colors">
+                        <a href={member.links.github} className="text-white/60 hover:text-white transition-colors">
                           <Github size={18} strokeWidth={1.5} />
                         </a>
-                        <a href={member.links.email} className="text-white/40 hover:text-white transition-colors">
+                        <a href={member.links.email} className="text-white/60 hover:text-white transition-colors">
                           <Mail size={18} strokeWidth={1.5} />
                         </a>
                       </div>

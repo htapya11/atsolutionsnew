@@ -30,7 +30,7 @@ export function FAQ() {
     <section className="py-32 bg-background border-t border-white/5 relative">
       <div className="container mx-auto px-6 max-w-4xl">
         <div className="mb-16 text-center">
-          <span className="text-xs font-mono uppercase tracking-widest text-white/40 mb-4 block">Common Inquiries</span>
+          <span className="text-xs font-mono uppercase tracking-widest text-white/60 mb-4 block">Common Inquiries</span>
           <h2 className="text-3xl md:text-5xl font-serif text-white">Clarity & Confidence</h2>
         </div>
 

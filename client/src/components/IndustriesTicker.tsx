@@ -22,7 +22,7 @@ export function IndustriesTicker() {
           transition={{ duration: 30, ease: "linear", repeat: Infinity }}
         >
           {[...industries, ...industries, ...industries].map((industry, i) => (
-            <div key={i} className="flex items-center gap-3 text-white/40 whitespace-nowrap hover:text-white/80 transition-colors cursor-default group">
+            <div key={i} className="flex items-center gap-3 text-white/60 whitespace-nowrap hover:text-white/80 transition-colors cursor-default group">
               <industry.icon className="w-5 h-5 stroke-[1.5]" />
               <span className="text-sm font-mono uppercase tracking-widest">{industry.name}</span>
             </div>

@@ -17,11 +17,11 @@ export function Booking() {
             
             <div className="space-y-8">
               <div>
-                <h3 className="text-sm font-mono uppercase tracking-widest text-white/40 mb-2">Office</h3>
+                <h3 className="text-sm font-mono uppercase tracking-widest text-white/60 mb-2">Office</h3>
                 <p className="text-xl">New Brunswick, NJ</p>
               </div>
               <div>
-                <h3 className="text-sm font-mono uppercase tracking-widest text-white/40 mb-2">Contact</h3>
+                <h3 className="text-sm font-mono uppercase tracking-widest text-white/60 mb-2">Contact</h3>
                 <p className="text-xl">saif@atsolutions.ai</p>
               </div>
             </div>

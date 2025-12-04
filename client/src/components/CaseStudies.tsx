@@ -42,10 +42,10 @@ export function CaseStudies() {
       <div className="container mx-auto px-6 relative z-10">
         <div className="mb-20 text-center md:text-left flex flex-col md:flex-row justify-between items-end">
           <div>
-            <span className="text-xs font-mono uppercase tracking-widest text-white/40 mb-4 block">Proven Impact</span>
+            <span className="text-xs font-mono uppercase tracking-widest text-white/60 mb-4 block">Proven Impact</span>
             <h2 className="text-4xl md:text-5xl font-serif text-white">Case Studies</h2>
           </div>
-          <p className="text-white/50 max-w-md mt-6 md:mt-0 text-right hidden md:block">
+          <p className="text-white/60 max-w-md mt-6 md:mt-0 text-right hidden md:block">
             Active implementations delivering value. <br/>
             Results projected based on initial pilot data.
           </p>

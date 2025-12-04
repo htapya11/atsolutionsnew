@@ -8,10 +8,10 @@ export function Footer() {
           <div className="col-span-1 md:col-span-2">
             <Link href="/">
               <a className="text-2xl font-serif font-bold text-white mb-6 block">
-                A&T<span className="text-white/40"> SOLUTIONS</span>
+                A&T<span className="text-white/60"> SOLUTIONS</span>
               </a>
             </Link>
-            <p className="text-white/40 max-w-md font-light">
+            <p className="text-white/60 max-w-md font-light">
               Redefining the intersection of artificial intelligence and human enterprise. 
               We build the systems that power tomorrow's industry leaders.
             </p>
@@ -36,11 +36,11 @@ export function Footer() {
           </div>
         </div>
         
-        <div className="mt-20 pt-8 border-t border-white/5 flex flex-col md:flex-row justify-between items-center text-white/20 text-xs">
+        <div className="mt-20 pt-8 border-t border-white/5 flex flex-col md:flex-row justify-between items-center text-white/40 text-xs">
           <p>&copy; 2025 A&T Solutions. All rights reserved.</p>
           <div className="flex space-x-6 mt-4 md:mt-0">
-            <a href="#" className="hover:text-white/40">Privacy Policy</a>
-            <a href="#" className="hover:text-white/40">Terms of Service</a>
+            <a href="#" className="hover:text-white/60">Privacy Policy</a>
+            <a href="#" className="hover:text-white/60">Terms of Service</a>
           </div>
         </div>
       </div>
