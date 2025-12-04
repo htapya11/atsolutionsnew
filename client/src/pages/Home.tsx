@@ -2,6 +2,7 @@ import { Navigation } from "@/components/Navigation";
 import { Hero } from "@/components/Hero";
 import { Services } from "@/components/Services";
 import { Methodology } from "@/components/Methodology";
+import { Team } from "@/components/Team";
 import { Footer } from "@/components/Footer";
 import { motion } from "framer-motion";
 import { ArrowRight } from "lucide-react";
@@ -14,6 +15,7 @@ export function Home() {
       <Hero />
       <Services />
       <Methodology />
+      <Team />
       
       <section className="py-32 bg-black/50 border-t border-white/5">
         <div className="container mx-auto px-6 text-center">
