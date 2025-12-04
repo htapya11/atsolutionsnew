@@ -1,6 +1,7 @@
 import { motion } from "framer-motion";
-import { Card, CardContent, CardHeader, CardTitle } from "@/components/ui/card";
-import { ArrowUpRight, Clock, TrendingUp, Users, Activity } from "lucide-react";
+import { Card, CardContent } from "@/components/ui/card";
+import { Dialog, DialogContent, DialogHeader, DialogTitle, DialogTrigger, DialogDescription } from "@/components/ui/dialog";
+import { ArrowUpRight, Clock, TrendingUp, Users, Activity, Plus } from "lucide-react";
 import legalImg from "@assets/generated_images/abstract_legal_scale_concept.png";
 import medicalImg from "@assets/generated_images/abstract_medical_data_flow.png";
 
@@ -50,80 +51,107 @@ export function CaseStudies() {
           </p>
         </div>
 
-        <div className="space-y-24">
+        <div className="grid grid-cols-1 md:grid-cols-2 gap-8">
           {cases.map((study, index) => (
-            <motion.div
-              key={index}
-              initial={{ opacity: 0, y: 40 }}
-              whileInView={{ opacity: 1, y: 0 }}
-              transition={{ duration: 0.8 }}
-              viewport={{ once: true }}
-              className={`flex flex-col lg:flex-row gap-12 items-center ${index % 2 === 1 ? 'lg:flex-row-reverse' : ''}`}
-            >
-              {/* Image Side */}
-              <div className="w-full lg:w-1/2 relative group">
-                <div className="absolute inset-0 bg-gradient-to-tr from-white/10 to-transparent opacity-0 group-hover:opacity-100 transition-opacity duration-700 z-10 pointer-events-none" />
-                <div className="rounded-none overflow-hidden border border-white/10 relative aspect-video lg:aspect-[4/3]">
-                   {/* Placeholder for generated image - using a gradient for now if image fails */}
-                  <div className="absolute inset-0 bg-gradient-to-br from-gray-900 to-black z-0" /> 
-                  <img 
-                    src={study.image} 
-                    alt={study.title}
-                    className="w-full h-full object-cover grayscale group-hover:grayscale-0 transition-all duration-700 transform group-hover:scale-105 relative z-10 mix-blend-luminosity group-hover:mix-blend-normal"
-                  />
-                </div>
-                
-                {/* Tags */}
-                <div className="flex gap-2 mt-4 flex-wrap">
-                  {study.tags.map((tag, i) => (
-                    <span key={i} className="text-[10px] font-mono uppercase tracking-widest px-2 py-1 border border-white/10 text-white/60 rounded-full">
-                      {tag}
-                    </span>
-                  ))}
-                </div>
-              </div>
+            <Dialog key={index}>
+              <DialogTrigger asChild>
+                <motion.div
+                  initial={{ opacity: 0, y: 20 }}
+                  whileInView={{ opacity: 1, y: 0 }}
+                  transition={{ duration: 0.5, delay: index * 0.1 }}
+                  viewport={{ once: true }}
+                  className="group cursor-pointer"
+                >
+                  <div className="relative h-[400px] border border-white/10 overflow-hidden">
+                    <div className="absolute inset-0 bg-gradient-to-t from-black via-black/20 to-transparent z-10 transition-opacity duration-500 opacity-80 group-hover:opacity-60" />
+                    
+                    {/* Background Image */}
+                    <img 
+                      src={study.image} 
+                      alt={study.title}
+                      className="w-full h-full object-cover grayscale transition-all duration-700 group-hover:grayscale-0 group-hover:scale-105"
+                    />
 
-              {/* Content Side */}
-              <div className="w-full lg:w-1/2 space-y-8">
-                <div>
-                  <div className="flex items-center gap-3 mb-2">
-                    <span className="w-8 h-[1px] bg-white/30"></span>
-                    <span className="text-xs font-mono uppercase tracking-widest text-white/60">{study.industry}</span>
-                  </div>
-                  <h3 className="text-3xl md:text-4xl font-serif text-white mb-2">{study.title}</h3>
-                  <p className="text-xl text-white/80 font-light italic">{study.subtitle}</p>
-                </div>
-
-                <div className="space-y-6 text-white/60 font-light leading-relaxed">
-                  <div>
-                    <strong className="text-white/90 block mb-1 font-medium">The Challenge:</strong>
-                    {study.problem}
-                  </div>
-                  <div>
-                    <strong className="text-white/90 block mb-1 font-medium">The A&T Solution:</strong>
-                    {study.solution}
-                  </div>
-                </div>
-
-                {/* Impact Metrics */}
-                <div className="relative pt-6 border-t border-white/10">
-                  <div className="absolute -top-3 left-0 md:left-auto md:right-0 bg-white/10 backdrop-blur-md px-2 py-1 rounded border border-white/10">
-                    <span className="text-[10px] font-mono uppercase tracking-widest text-white/80">Projected Impact</span>
-                  </div>
-                  <div className="grid grid-cols-3 gap-4">
-                    {study.impact.map((metric, i) => (
-                      <div key={i} className="text-center md:text-left">
-                        <div className="flex items-center justify-center md:justify-start gap-2 text-white/40 mb-1">
-                          <metric.icon size={14} />
-                          <span className="text-[10px] font-mono uppercase tracking-wider">{metric.label}</span>
+                    {/* Overlay Content */}
+                    <div className="absolute inset-0 z-20 p-8 flex flex-col justify-end">
+                      <div className="transform transition-transform duration-500 translate-y-4 group-hover:translate-y-0">
+                        <div className="flex items-center justify-between mb-2">
+                          <span className="text-xs font-mono uppercase tracking-widest text-white/60 border border-white/20 px-2 py-1 rounded-full backdrop-blur-sm">
+                            {study.industry}
+                          </span>
+                          <div className="w-8 h-8 rounded-full border border-white/20 flex items-center justify-center bg-black/50 backdrop-blur-sm opacity-0 group-hover:opacity-100 transition-opacity duration-300">
+                            <Plus className="w-4 h-4 text-white" />
+                          </div>
                         </div>
-                        <p className="text-xl md:text-2xl font-serif text-white">{metric.value}</p>
+                        
+                        <h3 className="text-3xl font-serif text-white mb-2">{study.title}</h3>
+                        <p className="text-white/60 font-light text-sm line-clamp-2 group-hover:text-white/80 transition-colors">
+                          {study.subtitle}
+                        </p>
                       </div>
-                    ))}
+                    </div>
+                  </div>
+                </motion.div>
+              </DialogTrigger>
+
+              <DialogContent className="max-w-4xl bg-background border-white/10 p-0 overflow-hidden gap-0 max-h-[90vh] overflow-y-auto">
+                <div className="flex flex-col lg:flex-row h-full">
+                  {/* Modal Image Side */}
+                  <div className="w-full lg:w-1/3 relative h-48 lg:h-auto">
+                    <div className="absolute inset-0 bg-gradient-to-b lg:bg-gradient-to-r from-transparent to-background z-10" />
+                    <img 
+                      src={study.image} 
+                      alt={study.title}
+                      className="w-full h-full object-cover grayscale"
+                    />
+                  </div>
+
+                  {/* Modal Content Side */}
+                  <div className="w-full lg:w-2/3 p-8 lg:p-12 space-y-8 bg-background">
+                    <DialogHeader>
+                      <div className="flex items-center gap-3 mb-4">
+                         <span className="w-8 h-[1px] bg-white/30"></span>
+                         <span className="text-xs font-mono uppercase tracking-widest text-white/60">{study.industry}</span>
+                      </div>
+                      <DialogTitle className="text-3xl md:text-4xl font-serif text-white mb-2">
+                        {study.title}
+                      </DialogTitle>
+                      <DialogDescription className="text-xl text-white/80 font-light italic">
+                        {study.subtitle}
+                      </DialogDescription>
+                    </DialogHeader>
+
+                    <div className="space-y-6 text-white/60 font-light leading-relaxed border-t border-white/10 pt-6">
+                      <div>
+                        <strong className="text-white/90 block mb-2 font-medium font-sans">The Challenge</strong>
+                        <p>{study.problem}</p>
+                      </div>
+                      <div>
+                        <strong className="text-white/90 block mb-2 font-medium font-sans">The A&T Solution</strong>
+                        <p>{study.solution}</p>
+                      </div>
+                    </div>
+
+                    <div className="relative pt-8 border-t border-white/10 mt-8">
+                      <div className="absolute -top-3 left-0 bg-white/10 backdrop-blur-md px-2 py-1 rounded border border-white/10">
+                        <span className="text-[10px] font-mono uppercase tracking-widest text-white/80">Projected Impact</span>
+                      </div>
+                      <div className="grid grid-cols-3 gap-4">
+                        {study.impact.map((metric, i) => (
+                          <div key={i} className="text-left">
+                            <div className="flex items-center gap-2 text-white/40 mb-1">
+                              <metric.icon size={14} />
+                              <span className="text-[10px] font-mono uppercase tracking-wider hidden sm:inline">{metric.label}</span>
+                            </div>
+                            <p className="text-lg md:text-2xl font-serif text-white">{metric.value}</p>
+                          </div>
+                        ))}
+                      </div>
+                    </div>
                   </div>
                 </div>
-              </div>
-            </motion.div>
+              </DialogContent>
+            </Dialog>
           ))}
         </div>
       </div>
