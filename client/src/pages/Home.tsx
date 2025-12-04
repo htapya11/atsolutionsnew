@@ -1,6 +1,5 @@
 import { Navigation } from "@/components/Navigation";
 import { Hero } from "@/components/Hero";
-import { TrustedBy } from "@/components/TrustedBy";
 import { IndustriesTicker } from "@/components/IndustriesTicker";
 import { Services } from "@/components/Services";
 import { CaseStudies } from "@/components/CaseStudies";
@@ -17,7 +16,6 @@ export function Home() {
     <div className="min-h-screen bg-background">
       <Navigation />
       <Hero />
-      <TrustedBy />
       <IndustriesTicker />
       <Services />
       <CaseStudies />
