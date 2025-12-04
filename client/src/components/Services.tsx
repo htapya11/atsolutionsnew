@@ -1,5 +1,6 @@
 import { motion } from "framer-motion";
-import { Card, CardContent, CardHeader, CardTitle, CardDescription } from "@/components/ui/card";
+import { ArrowRight, Layers, TrendingUp, Brain } from "lucide-react";
+import { cn } from "@/lib/utils";
 import imgAuto from "@assets/generated_images/Abstract_glass_geometric_structure_15cd22d5.png";
 import imgGrowth from "@assets/generated_images/Abstract_metallic_upward_spiral_da950dfe.png";
 import imgStrategy from "@assets/generated_images/Abstract_glowing_neural_node_2643927c.png";
@@ -9,19 +10,25 @@ const services = [
     title: "Workflow Architecture",
     description: "Rebuilding administrative foundations with intelligent automation. We identify bottlenecks and deploy autonomous agents to handle them.",
     image: imgAuto,
-    tag: "Structure"
+    tag: "Structure",
+    icon: Layers,
+    accent: "bg-blue-500"
   },
   {
     title: "Growth Engines",
     description: "Data-driven client acquisition systems. From lead scoring to personalized outreach, we build the engines that scale your revenue.",
     image: imgGrowth,
-    tag: "Scale"
+    tag: "Scale",
+    icon: TrendingUp,
+    accent: "bg-purple-500"
   },
   {
     title: "Strategic Intelligence",
     description: "Custom LLM integration for internal knowledge bases. Turn your company's history and data into an accessible, interactive oracle.",
     image: imgStrategy,
-    tag: "Insight"
+    tag: "Insight",
+    icon: Brain,
+    accent: "bg-emerald-500"
   }
 ];
 
@@ -31,10 +38,23 @@ export function Services() {
       <div className="container mx-auto px-6">
         <div className="flex flex-col md:flex-row justify-between items-end mb-20">
           <div className="max-w-xl">
-            <h2 className="text-4xl md:text-5xl font-serif text-white mb-6">Curated Solutions</h2>
-            <p className="text-white/60 text-lg font-light">
+            <motion.h2 
+              initial={{ opacity: 0, y: 20 }}
+              whileInView={{ opacity: 1, y: 0 }}
+              viewport={{ once: true }}
+              className="text-4xl md:text-5xl font-serif text-white mb-6"
+            >
+              Curated Solutions
+            </motion.h2>
+            <motion.p 
+              initial={{ opacity: 0, y: 20 }}
+              whileInView={{ opacity: 1, y: 0 }}
+              viewport={{ once: true }}
+              transition={{ delay: 0.1 }}
+              className="text-white/60 text-lg font-light"
+            >
               Our approach is not one-size-fits-all. We architect solutions specific to your operational DNA.
-            </p>
+            </motion.p>
           </div>
           <div className="hidden md:block pb-2">
             <div className="h-[1px] w-32 bg-white/20"></div>
@@ -49,30 +69,45 @@ export function Services() {
               whileInView={{ opacity: 1, y: 0 }}
               transition={{ duration: 0.5, delay: index * 0.2 }}
               viewport={{ once: true }}
+              className="group relative h-[500px] rounded-xl overflow-hidden border border-white/10 bg-black/40 backdrop-blur-sm"
             >
-              <Card className="glass-card border-none h-full overflow-hidden group hover:bg-white/5 transition-colors duration-500">
-                <div className="relative h-64 overflow-hidden">
-                  <div className="absolute inset-0 bg-gradient-to-t from-black/80 to-transparent z-10" />
-                  <img 
-                    src={service.image} 
-                    alt={service.title}
-                    className="w-full h-full object-cover transform grayscale group-hover:grayscale-0 group-hover:scale-105 transition-all duration-700 ease-out"
-                  />
-                  <div className="absolute bottom-4 left-4 z-20">
-                    <span className="text-xs font-mono uppercase tracking-wider text-white/80 border border-white/20 px-2 py-1 rounded-full backdrop-blur-sm">
-                      {service.tag}
-                    </span>
+              {/* Background Image with Overlay */}
+              <div className="absolute inset-0 z-0">
+                <div className="absolute inset-0 bg-gradient-to-b from-black/60 via-black/40 to-black/90 z-10" />
+                <img 
+                  src={service.image} 
+                  alt={service.title}
+                  className="w-full h-full object-cover transform grayscale group-hover:grayscale-0 group-hover:scale-110 transition-all duration-1000 ease-out opacity-60 group-hover:opacity-80"
+                />
+              </div>
+
+              {/* Hover Glow Effect */}
+              <div className={cn(
+                "absolute inset-0 opacity-0 group-hover:opacity-20 transition-opacity duration-700 z-10 bg-gradient-to-tr from-transparent to-white mix-blend-overlay"
+              )} />
+
+              {/* Content */}
+              <div className="absolute inset-0 z-20 p-8 flex flex-col justify-between">
+                <div className="flex justify-between items-start">
+                  <span className="inline-flex items-center gap-2 px-3 py-1 rounded-full bg-white/10 border border-white/10 backdrop-blur-md text-xs font-mono uppercase tracking-widest text-white/80">
+                    <service.icon size={12} />
+                    {service.tag}
+                  </span>
+                  <div className="w-10 h-10 rounded-full bg-white/5 border border-white/10 flex items-center justify-center opacity-0 group-hover:opacity-100 transform translate-y-4 group-hover:translate-y-0 transition-all duration-500">
+                    <ArrowRight className="text-white w-4 h-4" />
                   </div>
                 </div>
-                <CardHeader>
-                  <CardTitle className="text-2xl font-serif text-white font-medium">{service.title}</CardTitle>
-                </CardHeader>
-                <CardContent>
-                  <CardDescription className="text-white/60 leading-relaxed text-base">
+
+                <div className="transform translate-y-4 group-hover:translate-y-0 transition-transform duration-500">
+                  <h3 className="text-3xl font-serif text-white mb-4 group-hover:text-white transition-colors">
+                    {service.title}
+                  </h3>
+                  <div className="h-[1px] w-12 bg-white/30 mb-6 group-hover:w-full transition-all duration-700" />
+                  <p className="text-white/60 leading-relaxed font-light text-sm group-hover:text-white/80 transition-colors">
                     {service.description}
-                  </CardDescription>
-                </CardContent>
-              </Card>
+                  </p>
+                </div>
+              </div>
             </motion.div>
           ))}
         </div>
