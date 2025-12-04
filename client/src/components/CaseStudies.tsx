@@ -45,8 +45,8 @@ export function CaseStudies() {
             <h2 className="text-4xl md:text-5xl font-serif text-white">Case Studies</h2>
           </div>
           <p className="text-white/50 max-w-md mt-6 md:mt-0 text-right hidden md:block">
-            Real results from our tailored implementations. <br/>
-            Measurable efficiency. Tangible growth.
+            Active implementations delivering value. <br/>
+            Results projected based on initial pilot data.
           </p>
         </div>
 
@@ -106,16 +106,21 @@ export function CaseStudies() {
                 </div>
 
                 {/* Impact Metrics */}
-                <div className="grid grid-cols-3 gap-4 pt-6 border-t border-white/10">
-                  {study.impact.map((metric, i) => (
-                    <div key={i} className="text-center md:text-left">
-                      <div className="flex items-center justify-center md:justify-start gap-2 text-white/40 mb-1">
-                        <metric.icon size={14} />
-                        <span className="text-[10px] font-mono uppercase tracking-wider">{metric.label}</span>
+                <div className="relative pt-6 border-t border-white/10">
+                  <div className="absolute -top-3 left-0 md:left-auto md:right-0 bg-white/10 backdrop-blur-md px-2 py-1 rounded border border-white/10">
+                    <span className="text-[10px] font-mono uppercase tracking-widest text-white/80">Projected Impact</span>
+                  </div>
+                  <div className="grid grid-cols-3 gap-4">
+                    {study.impact.map((metric, i) => (
+                      <div key={i} className="text-center md:text-left">
+                        <div className="flex items-center justify-center md:justify-start gap-2 text-white/40 mb-1">
+                          <metric.icon size={14} />
+                          <span className="text-[10px] font-mono uppercase tracking-wider">{metric.label}</span>
+                        </div>
+                        <p className="text-xl md:text-2xl font-serif text-white">{metric.value}</p>
                       </div>
-                      <p className="text-xl md:text-2xl font-serif text-white">{metric.value}</p>
-                    </div>
-                  ))}
+                    ))}
+                  </div>
                 </div>
               </div>
             </motion.div>
