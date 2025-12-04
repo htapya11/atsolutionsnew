@@ -123,13 +123,6 @@
     mix-blend-mode: overlay;
     opacity: 0.7;
   }
-
-  /* Hide default cursor on desktop to use custom one */
-  @media (pointer: fine) {
-    * {
-      cursor: none !important;
-    }
-  }
 }
 
 @layer utilities {
