@@ -117,7 +117,7 @@ export function Methodology() {
                   </div>
 
                   <h3 className={cn(
-                    "text-xl font-medium text-white mb-4 transition-colors duration-500",
+                    "text-xl font-serif font-medium text-white mb-4 transition-colors duration-500",
                     step.text
                   )}>
                     {step.title}
