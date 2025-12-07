@@ -1,0 +1,70 @@
+
+A&T Solutions Logo
+A&T Solutions
+Solutions
+About Us
+Book Demo
+Security & Data Processing Agreement
+Last Updated: November 2025
+
+Enterprise Security
+Bank-level encryption and security protocols to protect your data
+
+Data Encryption
+End-to-end encryption for data in transit and at rest
+
+Compliance
+GDPR, CCPA, and SOC 2 compliant data handling
+
+Data Ownership
+You retain full ownership and control of your data
+
+Data Processing Agreement
+This Data Processing Agreement ("DPA") forms part of the service agreement between A&T AI Solutions LLC ("Processor") and the client ("Controller") for the provision of AI automation services.
+
+1. Data Processing
+We process data solely for the purpose of providing our services and in accordance with your instructions. We implement appropriate technical and organizational measures including:
+
+Encryption of data in transit (TLS 1.3) and at rest (AES-256)
+Regular security audits and penetration testing
+Access controls and authentication mechanisms
+Secure data centers with 24/7 monitoring
+Regular backups and disaster recovery procedures
+2. Data Subject Rights
+We assist you in responding to data subject requests, including access, rectification, erasure, and data portability requests, in accordance with applicable data protection laws.
+
+3. Subprocessors
+We may engage third-party subprocessors to assist in providing our services. Current subprocessors include:
+
+Cloud infrastructure providers (AWS, Google Cloud)
+AI model providers (OpenAI, Anthropic)
+Analytics and monitoring services
+4. Data Breach Notification
+In the event of a data breach, we will notify you without undue delay and no later than 72 hours after becoming aware of the breach, providing all relevant information to assess the impact.
+
+5. Data Deletion
+Upon termination of services or upon your request, we will delete or return all personal data in our possession within 30 days, unless retention is required by law.
+
+6. Audit Rights
+You have the right to audit our compliance with this DPA. We provide annual SOC 2 reports and will cooperate with reasonable audit requests.
+
+Contact for Security Matters
+For security-related inquiries or to report a security concern, please contact:
+
+saif@atsolutionsai.com or huzefa@atsolutionsai.com
+
+A&T Solutions Logo
+A&T Solutions
+AI consulting for small and mid-size businesses
+
+Quick Links
+About Us
+Our Solutions
+Book Demo
+Contact
+Legal
+Privacy Policy
+Security & DPA
+© 2025 A&T AI Solutions LLC. All rights reserved.
+
+Incorporated in New Jersey, 2025

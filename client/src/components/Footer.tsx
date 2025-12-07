@@ -39,7 +39,7 @@ export function Footer() {
           <p>&copy; 2026 A&T AI Solutions LLC. All rights reserved.</p>
           <div className="flex space-x-6 mt-4 md:mt-0">
             <Link href="/privacy"><a className="hover:text-white/60">Privacy Policy</a></Link>
-            <Link href="/terms"><a className="hover:text-white/60">Terms of Service</a></Link>
+            <Link href="/security"><a className="hover:text-white/60">Security & DPA</a></Link>
           </div>
         </div>
       </div>
