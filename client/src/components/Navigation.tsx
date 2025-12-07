@@ -23,6 +23,20 @@ export function Navigation() {
     setIsMobileMenuOpen(false);
   }, [location]);
 
+  const handleLogoClick = (e: React.MouseEvent) => {
+    if (location === "/") {
+      e.preventDefault();
+      window.scrollTo({ top: 0, behavior: "smooth" });
+    }
+  };
+
+  const handleInquireClick = () => {
+    if (location === "/book") {
+      window.scrollTo({ top: 0, behavior: "smooth" });
+    }
+    setIsMobileMenuOpen(false);
+  };
+
   return (
     <>
       <nav
@@ -32,31 +46,38 @@ export function Navigation() {
         )}
       >
         <div className="container mx-auto px-6 flex items-center justify-between">
-          <Link href="/#">
-            <a className="text-2xl font-serif font-bold tracking-tighter text-white hover:opacity-90 transition-opacity z-50 relative">
+          <Link href="/">
+            <a 
+              className="text-2xl font-serif font-bold tracking-tighter text-white hover:opacity-90 transition-opacity z-50 relative"
+              onClick={handleLogoClick}
+            >
               A&T<span className="text-white/60"> SOLUTIONS</span>
             </a>
           </Link>
 
           {/* Desktop Menu */}
           <div className="hidden md:flex items-center space-x-8">
-            <a href="/#solutions" className={cn("text-sm font-medium transition-colors hover:text-white", location === "/#solutions" ? "text-white" : "text-white/60")}>
+            <a href="/#solutions" className={cn("text-sm font-medium transition-colors hover:text-white", location === "/" && window.location.hash === "#solutions" ? "text-white" : "text-white/60")}>
               Solutions
             </a>
-            <a href="/#case-studies" className={cn("text-sm font-medium transition-colors hover:text-white", location === "/#case-studies" ? "text-white" : "text-white/60")}>
+            <a href="/#case-studies" className={cn("text-sm font-medium transition-colors hover:text-white", location === "/" && window.location.hash === "#case-studies" ? "text-white" : "text-white/60")}>
               Case Studies
             </a>
-            <a href="/#methodology" className={cn("text-sm font-medium transition-colors hover:text-white", location === "/#methodology" ? "text-white" : "text-white/60")}>
+            <a href="/#methodology" className={cn("text-sm font-medium transition-colors hover:text-white", location === "/" && window.location.hash === "#methodology" ? "text-white" : "text-white/60")}>
               Our Process
             </a>
-            <a href="/#team" className={cn("text-sm font-medium transition-colors hover:text-white", location === "/#team" ? "text-white" : "text-white/60")}>
+            <a href="/#team" className={cn("text-sm font-medium transition-colors hover:text-white", location === "/" && window.location.hash === "#team" ? "text-white" : "text-white/60")}>
               Leadership
             </a>
-            <a href="/#faq" className={cn("text-sm font-medium transition-colors hover:text-white", location === "/#faq" ? "text-white" : "text-white/60")}>
+            <a href="/#faq" className={cn("text-sm font-medium transition-colors hover:text-white", location === "/" && window.location.hash === "#faq" ? "text-white" : "text-white/60")}>
               Common Inquiries
             </a>
             <Link href="/book">
-              <Button variant="outline" className="border-white/20 bg-transparent text-white hover:bg-white hover:text-black transition-all duration-300 font-sans tracking-wide shimmer-btn">
+              <Button 
+                variant="outline" 
+                className="border-white/20 bg-transparent text-white hover:bg-white hover:text-black transition-all duration-300 font-sans tracking-wide shimmer-btn"
+                onClick={handleInquireClick}
+              >
                 Inquire
               </Button>
             </Link>
@@ -100,7 +121,11 @@ export function Navigation() {
               </a>
               <div className="w-16 h-[1px] bg-white/10 my-4"></div>
               <Link href="/book">
-                <Button size="lg" className="w-full max-w-xs bg-white text-black hover:bg-gray-200 text-lg h-14 shimmer-btn" onClick={() => setIsMobileMenuOpen(false)}>
+                <Button 
+                  size="lg" 
+                  className="w-full max-w-xs bg-white text-black hover:bg-gray-200 text-lg h-14 shimmer-btn" 
+                  onClick={handleInquireClick}
+                >
                   Start Inquiry
                 </Button>
               </Link>
