@@ -6,7 +6,7 @@ export function Footer() {
       <div className="container mx-auto px-6">
         <div className="grid grid-cols-1 md:grid-cols-4 gap-12">
           <div className="col-span-1 md:col-span-2">
-            <Link href="/">
+            <Link href="/#">
               <a className="text-2xl font-serif font-bold text-white mb-6 block">
                 A&T<span className="text-white/60"> SOLUTIONS</span>
               </a>

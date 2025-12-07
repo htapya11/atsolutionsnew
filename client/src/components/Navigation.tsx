@@ -32,7 +32,7 @@ export function Navigation() {
         )}
       >
         <div className="container mx-auto px-6 flex items-center justify-between">
-          <Link href="/">
+          <Link href="/#">
             <a className="text-2xl font-serif font-bold tracking-tighter text-white hover:opacity-90 transition-opacity z-50 relative">
               A&T<span className="text-white/60"> SOLUTIONS</span>
             </a>

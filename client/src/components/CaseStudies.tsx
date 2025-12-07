@@ -41,7 +41,7 @@ export function CaseStudies() {
     <section id="case-studies" className="py-20 bg-background relative overflow-hidden border-t border-white/5">
       <div className="container mx-auto px-6 relative z-10">
         <div className="mb-20 text-center md:text-left flex flex-col md:flex-row justify-between items-end">
-          <div>
+          <div className="w-full md:w-auto text-left">
             <span className="text-xs font-mono uppercase tracking-widest text-white/60 mb-4 block">Proven Impact</span>
             <h2 className="text-4xl md:text-5xl font-serif text-white">Case Studies</h2>
           </div>
@@ -63,13 +63,13 @@ export function CaseStudies() {
                   className="group cursor-pointer"
                 >
                   <div className="relative h-[400px] border border-white/10 overflow-hidden">
-                    <div className="absolute inset-0 bg-gradient-to-t from-black via-black/20 to-transparent z-10 transition-opacity duration-500 opacity-80 group-hover:opacity-60" />
+                    <div className="absolute inset-0 bg-gradient-to-t from-black via-black/20 to-transparent z-10 transition-opacity duration-500 opacity-80 md:group-hover:opacity-60" />
                     
                     {/* Background Image */}
                     <img 
                       src={study.image} 
                       alt={study.title}
-                      className="w-full h-full object-cover grayscale transition-all duration-700 group-hover:grayscale-0 group-hover:scale-105"
+                      className="w-full h-full object-cover grayscale-0 md:grayscale transition-all duration-700 md:group-hover:grayscale-0 md:group-hover:scale-105"
                     />
 
                     {/* Overlay Content */}
@@ -79,7 +79,7 @@ export function CaseStudies() {
                           <span className="text-xs font-mono uppercase tracking-widest text-white/60 border border-white/20 px-2 py-1 rounded-full backdrop-blur-sm">
                             {study.industry}
                           </span>
-                          <div className="w-8 h-8 rounded-full border border-white/20 flex items-center justify-center bg-black/50 backdrop-blur-sm opacity-0 group-hover:opacity-100 transition-opacity duration-300">
+                          <div className="w-8 h-8 rounded-full border border-white/20 flex items-center justify-center bg-black/50 backdrop-blur-sm opacity-100 md:opacity-0 md:group-hover:opacity-100 transition-opacity duration-300">
                             <Plus className="w-4 h-4 text-white" />
                           </div>
                         </div>
@@ -94,8 +94,8 @@ export function CaseStudies() {
                 </motion.div>
               </DialogTrigger>
 
-              <DialogContent className="max-w-4xl bg-background border-white/10 p-0 overflow-hidden gap-0 max-h-[90vh] overflow-y-auto [&>button]:hidden">
-                <DialogClose className="absolute right-4 top-4 z-50 p-2 rounded-full bg-black/50 text-white/80 hover:bg-white hover:text-black transition-all backdrop-blur-sm ring-offset-background focus:outline-none focus:ring-2 focus:ring-ring focus:ring-offset-2">
+              <DialogContent className="max-w-4xl bg-background border-white/10 p-0 overflow-hidden gap-0 max-h-[85vh] overflow-y-auto">
+                <DialogClose className="fixed md:absolute right-4 top-4 z-50 p-2 rounded-full bg-black/50 text-white hover:bg-white hover:text-black transition-all backdrop-blur-sm border border-white/10">
                   <X className="h-5 w-5" />
                   <span className="sr-only">Close</span>
                 </DialogClose>

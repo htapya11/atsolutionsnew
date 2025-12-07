@@ -121,13 +121,13 @@ export function Services() {
                     <img 
                       src={service.image} 
                       alt={service.title}
-                      className="w-full h-full object-cover transform grayscale group-hover:grayscale-0 group-hover:scale-110 transition-all duration-1000 ease-out opacity-60 group-hover:opacity-80"
+                      className="w-full h-full object-cover transform grayscale-0 md:grayscale md:group-hover:grayscale-0 md:group-hover:scale-110 transition-all duration-1000 ease-out opacity-80 md:opacity-60 md:group-hover:opacity-80"
                     />
                   </div>
 
                   {/* Hover Glow Effect */}
                   <div className={cn(
-                    "absolute inset-0 opacity-0 group-hover:opacity-20 transition-opacity duration-700 z-10 bg-gradient-to-tr from-transparent to-white mix-blend-overlay"
+                    "absolute inset-0 opacity-0 md:group-hover:opacity-20 transition-opacity duration-700 z-10 bg-gradient-to-tr from-transparent to-white mix-blend-overlay"
                   )} />
 
                   {/* Content */}
@@ -137,17 +137,17 @@ export function Services() {
                         <service.icon size={12} />
                         {service.tag}
                       </span>
-                      <div className="w-10 h-10 rounded-full bg-white/5 border border-white/10 flex items-center justify-center opacity-0 group-hover:opacity-100 transform translate-y-4 group-hover:translate-y-0 transition-all duration-500">
+                      <div className="w-10 h-10 rounded-full bg-white/5 border border-white/10 flex items-center justify-center opacity-100 md:opacity-0 md:group-hover:opacity-100 transform translate-y-0 md:translate-y-4 md:group-hover:translate-y-0 transition-all duration-500">
                         <ArrowRight className="text-white w-4 h-4" />
                       </div>
                     </div>
 
-                    <div className="transform translate-y-4 group-hover:translate-y-0 transition-transform duration-500">
-                      <h3 className="text-3xl font-serif text-white mb-4 group-hover:text-white transition-colors">
+                    <div className="transform translate-y-0 md:translate-y-4 md:group-hover:translate-y-0 transition-transform duration-500">
+                      <h3 className="text-3xl font-serif text-white mb-4 md:group-hover:text-white transition-colors">
                         {service.title}
                       </h3>
-                      <div className="h-[1px] w-12 bg-white/30 mb-6 group-hover:w-full transition-all duration-700" />
-                      <p className="text-white/60 leading-relaxed font-light text-sm group-hover:text-white/80 transition-colors">
+                      <div className="h-[1px] w-full md:w-12 bg-white/30 mb-6 md:group-hover:w-full transition-all duration-700" />
+                      <p className="text-white/80 md:text-white/60 leading-relaxed font-light text-sm md:group-hover:text-white/80 transition-colors">
                         {service.description}
                       </p>
                     </div>
@@ -155,8 +155,8 @@ export function Services() {
                 </motion.div>
               </DialogTrigger>
 
-              <DialogContent className="max-w-3xl bg-background border-white/10 p-0 overflow-hidden gap-0">
-                <DialogClose className="absolute right-4 top-4 z-50 p-2 rounded-full bg-black/50 text-white/80 hover:bg-white hover:text-black transition-all backdrop-blur-sm ring-offset-background focus:outline-none focus:ring-2 focus:ring-ring focus:ring-offset-2">
+              <DialogContent className="max-w-3xl bg-background border-white/10 p-0 overflow-hidden gap-0 max-h-[85vh] overflow-y-auto">
+                <DialogClose className="fixed md:absolute right-4 top-4 z-50 p-2 rounded-full bg-black/50 text-white hover:bg-white hover:text-black transition-all backdrop-blur-sm border border-white/10">
                   <X className="h-5 w-5" />
                   <span className="sr-only">Close</span>
                 </DialogClose>
