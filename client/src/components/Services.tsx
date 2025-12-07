@@ -16,7 +16,7 @@ const services = [
   },
   {
     title: "Growth Engines",
-    description: "Data-driven client acquisition systems. From lead scoring to personalized outreach, we build the engines that scale your revenue.",
+    description: "Data driven client acquisition systems. From lead scoring to personalized outreach, we build the engines that scale your revenue.",
     image: imgGrowth,
     tag: "Scale",
     icon: TrendingUp,
@@ -53,7 +53,7 @@ export function Services() {
               transition={{ delay: 0.1 }}
               className="text-white/60 text-lg font-light"
             >
-              Our approach is not one-size-fits-all. We architect solutions specific to your operational DNA.
+              Our approach is not one size fits all. We architect solutions specific to your operational DNA.
             </motion.p>
           </div>
           <div className="hidden md:block pb-2">

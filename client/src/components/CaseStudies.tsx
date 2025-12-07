@@ -11,7 +11,7 @@ const cases = [
     subtitle: "Claims Processing Automation",
     industry: "Healthcare",
     problem: "A growing practice processing hundreds of claims monthly faced a 15% denial rate, translating to ~$34k in annual revenue leakage. Staff were bogged down by manual submissions and appeals.",
-    solution: "We developed an intelligent claims automation system that validates claims pre-submission, flags issues, automates follow-ups, and tracks denial patterns—all while maintaining full HIPAA compliance.",
+    solution: "We developed an intelligent claims automation system that validates claims pre submission, flags issues, automates follow ups, and tracks denial patterns—all while maintaining full HIPAA compliance.",
     impact: [
       { label: "Revenue Recovered", value: "$34k/yr", icon: ArrowUpRight },
       { label: "Scalability Support", value: "1k+ Appts", icon: Users },
@@ -24,10 +24,10 @@ const cases = [
     title: "Solo Law Practice",
     subtitle: "Attorney Referral Automation",
     industry: "Legal Services",
-    problem: "A NJ solo practitioner was spending 20-30 minutes daily on manual lead generation research. Their most effective channel (attorney referrals) converted at 25%, but scaling manually was unsustainable.",
-    solution: "We built an AI referral network system that scans databases, scores potential sources based on 50+ signals (practice area, workload), and generates hyper-personalized outreach emails for review.",
+    problem: "A NJ solo practitioner was spending 20 to 30 minutes daily on manual lead generation research. Their most effective channel (attorney referrals) converted at 25%, but scaling manually was unsustainable.",
+    solution: "We built an AI referral network system that scans databases, scores potential sources based on 50+ signals (practice area, workload), and generates hyper personalized outreach emails for review.",
     impact: [
-      { label: "Hours Saved Monthly", value: "15-20", icon: Clock },
+      { label: "Hours Saved Monthly", value: "15 to 20", icon: Clock },
       { label: "Outreach Volume", value: "5x", icon: TrendingUp },
       { label: "Monthly Revenue", value: "+$1.5k", icon: ArrowUpRight }
     ],

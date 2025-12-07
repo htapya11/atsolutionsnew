@@ -6,16 +6,16 @@ import saifImg from "@assets/saif_1764815570225.jpg";
 const team = [
   {
     name: "Saif Abbas",
-    role: "Co-Founder",
+    role: "Co Founder",
     education: "B.S. Data Science & Finance, Rutgers",
-    bio: "Saif combines his expertise in data science and finance to deliver data-driven AI solutions. His unique background enables him to understand both the technical and business aspects of AI implementation.",
+    bio: "Saif combines his expertise in data science and finance to deliver data driven AI solutions. His unique background enables him to understand both the technical and business aspects of AI implementation.",
     skills: ["AI/ML", "Data Science", "Cloud Computing", "DevOps", "MERN Stack"],
     image: saifImg,
     expertise: [
       "Specialized in machine learning model development and deployment",
       "Expert in cloud infrastructure and DevOps practices",
-      "Built end-to-end data pipelines for business intelligence",
-      "Full-stack developer with MERN stack"
+      "Built end to end data pipelines for business intelligence",
+      "Full stack developer with MERN stack"
     ],
     links: {
       linkedin: "#",
@@ -25,16 +25,16 @@ const team = [
   },
   {
     name: "Huzefa Tapya",
-    role: "Co-Founder",
+    role: "Co Founder",
     education: "B.S. Computer Science, Rutgers",
-    bio: "Huzefa is a passionate technologist with expertise in building AI-powered solutions. With a strong background in computer science from Rutgers University, he specializes in creating intelligent agents and full-stack applications that solve real business problems.",
-    skills: ["AI Agents", "Full-Stack", "Python/JS", "LangChain", "FastAPI"],
+    bio: "Huzefa is a passionate technologist with expertise in building AI powered solutions. With a strong background in computer science from Rutgers University, he specializes in creating intelligent agents and full stack applications that solve real business problems.",
+    skills: ["AI Agents", "Full Stack", "Python/JS", "LangChain", "FastAPI"],
     image: huzefaImg,
     expertise: [
       "Led development of multiple AI automation systems for SMBs",
       "Expert in LangChain and modern AI frameworks",
       "Built scalable backend systems using FastAPI and Python",
-      "Full-stack developer proficient in modern web technologies"
+      "Full stack developer proficient in modern web technologies"
     ],
     links: {
       linkedin: "#",

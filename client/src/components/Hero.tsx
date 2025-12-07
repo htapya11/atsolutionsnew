@@ -52,7 +52,7 @@ export function Hero() {
           className="max-w-2xl mx-auto text-lg md:text-xl text-white/60 mb-10 font-light leading-relaxed"
         >
           We craft bespoke AI workflows that automate the mundane and amplify the extraordinary. 
-          Tailored solutions for growth-focused enterprises.
+          Tailored solutions for growth focused enterprises.
         </motion.p>
 
         <motion.div

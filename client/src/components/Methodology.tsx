@@ -6,7 +6,7 @@ const steps = [
   {
     number: "01",
     title: "Discovery & Audit",
-    description: "We map your existing operational landscape, identifying friction points and high-leverage opportunities for automation.",
+    description: "We map your existing operational landscape, identifying friction points and high leverage opportunities for automation.",
     icon: Search,
     color: "from-blue-500/20 to-cyan-500/20",
     border: "group-hover:border-cyan-500/50",
@@ -77,7 +77,7 @@ export function Methodology() {
             transition={{ delay: 0.2 }}
             className="text-white/60 max-w-2xl mx-auto font-light text-lg"
           >
-            A rigorous, four-step framework designed to transform potential into performance.
+            A rigorous, four step framework designed to transform potential into performance.
           </motion.p>
         </div>
 

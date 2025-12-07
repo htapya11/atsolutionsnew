@@ -9,15 +9,15 @@ import { motion } from "framer-motion";
 const faqs = [
   {
     question: "How does A&T ensure data security?",
-    answer: "Security is our bedrock. We deploy self-hosted, isolated AI instances that run within your existing private cloud infrastructure. Your proprietary data never leaves your control and is never used to train public models."
+    answer: "Security is our bedrock. We deploy self hosted, isolated AI instances that run within your existing private cloud infrastructure. Your proprietary data never leaves your control and is never used to train public models."
   },
   {
     question: "Will AI replace my current workforce?",
-    answer: "Our philosophy is 'Augmentation, not Replacement.' We build tools that handle repetitive administrative burden, allowing your human talent to focus on high-value strategy, client relationships, and creative problem-solving."
+    answer: "Our philosophy is 'Augmentation, not Replacement.' We build tools that handle repetitive administrative burden, allowing your human talent to focus on high value strategy, client relationships, and creative problem solving."
   },
   {
     question: "What is the typical timeline for implementation?",
-    answer: "We move with precision. A typical engagement starts with a 2-week audit, followed by a 4-6 week development sprint. Most clients see their first deployed agent providing value within 45 days."
+    answer: "We move with precision. A typical engagement starts with a 2 week audit, followed by a 4 to 6 week development sprint. Most clients see their first deployed agent providing value within 45 days."
   },
   {
     question: "Do I need a technical team to manage these solutions?",
@@ -29,11 +29,11 @@ const faqs = [
   },
   {
     question: "Are your healthcare and legal solutions compliant?",
-    answer: "Compliance is non-negotiable. Our architecture is designed from the ground up to meet HIPAA, GDPR, and SOC2 requirements. We ensure data sanitization, audit logging, and role-based access control are embedded in every solution we deploy."
+    answer: "Compliance is non negotiable. Our architecture is designed from the ground up to meet HIPAA, GDPR, and SOC2 requirements. We ensure data sanitization, audit logging, and role based access control are embedded in every solution we deploy."
   },
   {
     question: "What kind of ROI can we typically expect?",
-    answer: "While results vary by use case, our partners typically see a 40-60% reduction in manual processing time within the first quarter. For high-volume workflows like claims processing or lead qualification, ROI is often realized in under 6 months through reclaimed labor hours and increased throughput."
+    answer: "While results vary by use case, our partners typically see a 40 to 60% reduction in manual processing time within the first quarter. For high volume workflows like claims processing or lead qualification, ROI is often realized in under 6 months through reclaimed labor hours and increased throughput."
   }
 ];
 
