@@ -16,7 +16,7 @@ const steps = [
   {
     number: "02",
     title: "Architecture",
-    description: "Our engineers design a bespoke AI infrastructure that integrates seamlessly with your current stack, ensuring data security and scalability.",
+    description: "Our engineers design a tailored AI infrastructure that integrates seamlessly with your current stack, ensuring data security and scalability.",
     icon: LayoutTemplate,
     color: "from-indigo-500/20 to-purple-500/20",
     border: "group-hover:border-purple-500/50",
