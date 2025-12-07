@@ -2,7 +2,7 @@ import { motion } from "framer-motion";
 import { ArrowRight, Layers, TrendingUp, Brain, X, Check } from "lucide-react";
 import { cn } from "@/lib/utils";
 import { Dialog, DialogContent, DialogTrigger, DialogClose } from "@/components/ui/dialog";
-import imgAuto from "@assets/generated_images/Abstract_glass_geometric_structure_15cd22d5.png";
+import imgAuto from "@assets/generated_images/vibrant_blue_and_cyan_digital_workflow_abstraction.png";
 import imgGrowth from "@assets/generated_images/Abstract_metallic_upward_spiral_da950dfe.png";
 import imgStrategy from "@assets/generated_images/Abstract_glowing_neural_node_2643927c.png";
 
@@ -79,8 +79,8 @@ export function Services() {
   return (
     <section id="solutions" className="py-20 bg-background relative overflow-hidden">
       <div className="container mx-auto px-6">
-        <div className="flex flex-col md:flex-row justify-between items-end mb-20">
-          <div className="max-w-xl">
+        <div className="flex flex-col md:flex-row justify-between items-end mb-20 text-center md:text-left">
+          <div className="max-w-xl mx-auto md:mx-0">
             <motion.h2 
               initial={{ opacity: 0, y: 20 }}
               whileInView={{ opacity: 1, y: 0 }}

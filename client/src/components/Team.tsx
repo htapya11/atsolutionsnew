@@ -95,8 +95,8 @@ export function Team() {
                   </div>
 
                   {/* Content Section */}
-                  <div className="md:w-3/5 p-8 flex flex-col">
-                    <div className="mb-6">
+                  <div className="md:w-3/5 p-8 flex flex-col text-center md:text-left items-center md:items-start">
+                    <div className="mb-6 w-full">
                       <h3 className="text-2xl font-serif text-white mb-1">{member.name}</h3>
                       <p className="text-white/70 font-mono text-sm mb-2">{member.role}</p>
                       <p className="text-white/60 text-xs tracking-wide">{member.education}</p>
@@ -117,7 +117,7 @@ export function Team() {
                       </div>
                     </div>
 
-                    <div className="mt-auto pt-6 border-t border-white/5 flex justify-between items-center">
+                    <div className="mt-auto pt-6 border-t border-white/5 flex w-full justify-center md:justify-start items-center">
                       <div className="flex space-x-4">
                         <a href={member.links.linkedin} className="text-white/60 hover:text-white transition-colors" target="_blank" rel="noopener noreferrer">
                           <Linkedin size={18} strokeWidth={1.5} />

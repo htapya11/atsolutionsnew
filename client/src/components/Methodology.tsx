@@ -97,14 +97,14 @@ export function Methodology() {
                 "hover:-translate-y-2 hover:shadow-xl",
                 step.glow
               )}>
-                {/* Gradient Background on Hover */}
+                {/* Gradient Background on Hover (Now visible by default as requested) */}
                 <div className={cn(
-                  "absolute inset-0 rounded-2xl bg-gradient-to-br opacity-20 group-hover:opacity-100 transition-opacity duration-500 pointer-events-none",
+                  "absolute inset-0 rounded-2xl bg-gradient-to-br opacity-80 group-hover:opacity-100 transition-opacity duration-500 pointer-events-none",
                   step.color
                 )} />
 
-                <div className="relative z-10 flex flex-col h-full">
-                  <div className="flex justify-between items-start mb-8">
+                <div className="relative z-10 flex flex-col h-full items-center text-center md:items-start md:text-left">
+                  <div className="flex w-full justify-between items-start mb-8">
                     <div className={cn(
                       "w-12 h-12 rounded-xl bg-white/5 border border-white/10 flex items-center justify-center transition-colors duration-500",
                       "group-hover:bg-black/40 group-hover:border-white/20"

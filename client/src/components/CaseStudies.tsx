@@ -41,11 +41,11 @@ export function CaseStudies() {
     <section id="case-studies" className="py-20 bg-background relative overflow-hidden border-t border-white/5">
       <div className="container mx-auto px-6 relative z-10">
         <div className="mb-20 text-center md:text-left flex flex-col md:flex-row justify-between items-end">
-          <div className="w-full md:w-auto text-left">
+          <div className="w-full md:w-auto text-center md:text-left">
             <span className="text-xs font-mono uppercase tracking-widest text-white/60 mb-4 block">Proven Impact</span>
             <h2 className="text-4xl md:text-5xl font-serif text-white">Case Studies</h2>
           </div>
-          <p className="text-white/60 max-w-md mt-6 md:mt-0 text-right hidden md:block">
+          <p className="text-white/60 max-w-md mt-6 md:mt-0 text-center md:text-right hidden md:block mx-auto md:mx-0">
             Active implementations delivering value. <br/>
             Results projected based on initial pilot data.
           </p>
