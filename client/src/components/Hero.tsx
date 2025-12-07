@@ -41,7 +41,7 @@ export function Hero() {
             transition={{ duration: 1.2, delay: 1 }}
             className="text-white/50 italic inline-block"
           >
-            Intelligence
+            Artificial Intelligence
           </motion.span>
         </motion.h1>
 
@@ -63,7 +63,7 @@ export function Hero() {
         >
           <Link href="/book">
             <Button size="lg" className="min-w-[180px] bg-white text-black hover:bg-gray-200 transition-colors rounded-none text-base h-12 shimmer-btn">
-              Start Integration
+              Schedule Consultation
             </Button>
           </Link>
           <Link href="/solutions">

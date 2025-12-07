@@ -42,7 +42,7 @@ export function Navigation() {
           <div className="hidden md:flex items-center space-x-8">
             <Link href="/">
               <a className={cn("text-sm font-medium transition-colors hover:text-white", location === "/" ? "text-white" : "text-white/60")}>
-                Concierge
+                Agency
               </a>
             </Link>
             <Link href="/solutions">
@@ -85,7 +85,7 @@ export function Navigation() {
             <div className="flex flex-col items-center space-y-8 w-full px-8">
               <Link href="/">
                 <a className={cn("text-2xl font-serif font-medium transition-colors", location === "/" ? "text-white" : "text-white/60")}>
-                  Concierge
+                  Agency
                 </a>
               </Link>
               <Link href="/solutions">
