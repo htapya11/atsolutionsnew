@@ -1,7 +1,7 @@
 import { motion } from "framer-motion";
 import { Github, Linkedin, Mail, Code2, Database, Cpu, Globe, Terminal, Server } from "lucide-react";
 import huzefaImg from "@assets/image_1764815232386.png";
-import saifImg from "@assets/saif_1764815570225.jpg";
+import saifImg from "@assets/saif_pic_1765131029562.jpeg";
 
 const team = [
   {
