@@ -34,6 +34,7 @@ export function BookingForm() {
   async function onSubmit(values: z.infer<typeof formSchema>) {
     setIsSubmitting(true);
     try {
+      console.log("Submitting to Web3Forms...", values);
       const response = await fetch("https://api.web3forms.com/submit", {
         method: "POST",
         headers: {
@@ -43,11 +44,14 @@ export function BookingForm() {
         body: JSON.stringify({
           access_key: "37b74794-2641-4778-81d7-07e137208dd4",
           subject: `New Inquiry from ${values.name} (${values.company})`,
+          from_name: values.name,
+          botcheck: false,
           ...values,
         }),
       });
 
       const result = await response.json();
+      console.log("Web3Forms response:", result);
 
       if (result.success) {
         toast({
@@ -56,16 +60,18 @@ export function BookingForm() {
         });
         form.reset();
       } else {
+        console.error("Web3Forms error:", result);
         toast({
-          title: "Something went wrong",
-          description: result.message || "Please try again later.",
+          title: "Submission Error",
+          description: result.message || "Please check your connection and try again.",
           variant: "destructive",
         });
       }
     } catch (error) {
+      console.error("Fetch error:", error);
       toast({
-        title: "Error",
-        description: "Failed to send message. Please try again later.",
+        title: "Connection Error",
+        description: "Failed to send message. Please check your internet connection.",
         variant: "destructive",
       });
     } finally {

@@ -86,13 +86,8 @@ export function Navigation() {
         )}
       >
         <div className="container mx-auto px-6 flex items-center justify-between">
-          <Link href="/">
-            <a 
-              className="text-2xl font-serif font-bold tracking-tighter text-white hover:opacity-90 transition-opacity z-50 relative"
-              onClick={handleLogoClick}
-            >
-              A&T<span className="text-white/60"> SOLUTIONS</span>
-            </a>
+          <Link href="/" className="text-2xl font-serif font-bold tracking-tighter text-white hover:opacity-90 transition-opacity z-50 relative" onClick={handleLogoClick}>
+            A&T<span className="text-white/60"> SOLUTIONS</span>
           </Link>
 
           {/* Desktop Menu */}
@@ -112,15 +107,16 @@ export function Navigation() {
             <a href="/#faq" className={cn("text-sm font-medium transition-colors hover:text-white", location === "/" && activeSection === "faq" ? "text-white" : "text-white/60")}>
               Common Inquiries
             </a>
-            <Link href="/book">
-              <Button 
-                variant="outline"  
-                className="border-white/20 bg-transparent text-white hover:bg-white hover:text-black transition-all duration-300 font-sans tracking-wide shimmer-btn"
-                onClick={handleInquireClick}
-              >
+            <Button 
+              asChild
+              variant="outline"  
+              className="border-white/20 bg-transparent text-white hover:bg-white hover:text-black transition-all duration-300 font-sans tracking-wide shimmer-btn"
+              onClick={handleInquireClick}
+            >
+              <Link href="/book">
                 Inquire
-              </Button>
-            </Link>
+              </Link>
+            </Button>
           </div>
 
           {/* Mobile Menu Button */}
@@ -160,15 +156,16 @@ export function Navigation() {
                 Common Inquiries
               </a>
               <div className="w-16 h-[1px] bg-white/10 my-4"></div>
-              <Link href="/book">
-                <Button 
-                  size="lg" 
-                  className="w-full max-w-xs bg-white text-black hover:bg-gray-200 text-lg h-14 shimmer-btn" 
-                  onClick={handleInquireClick}
-                >
+              <Button 
+                asChild
+                size="lg" 
+                className="w-full max-w-xs bg-white text-black hover:bg-gray-200 text-lg h-14 shimmer-btn" 
+                onClick={handleInquireClick}
+              >
+                <Link href="/book">
                   Start Inquiry
-                </Button>
-              </Link>
+                </Link>
+              </Button>
               
               <div className="absolute bottom-12 text-white/30 text-xs font-mono uppercase tracking-widest">
                 A&T Solutions © 2026
