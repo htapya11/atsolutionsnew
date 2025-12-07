@@ -99,7 +99,7 @@ export function Methodology() {
               )}>
                 {/* Gradient Background on Hover */}
                 <div className={cn(
-                  "absolute inset-0 rounded-2xl bg-gradient-to-br opacity-0 group-hover:opacity-100 transition-opacity duration-500 pointer-events-none",
+                  "absolute inset-0 rounded-2xl bg-gradient-to-br opacity-20 group-hover:opacity-100 transition-opacity duration-500 pointer-events-none",
                   step.color
                 )} />
 

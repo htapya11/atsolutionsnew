@@ -90,7 +90,7 @@ export function Team() {
                     <img 
                       src={member.image} 
                       alt={member.name}
-                      className="w-full h-full object-cover object-top transition-transform duration-700 group-hover:scale-105 grayscale group-hover:grayscale-0"
+                      className="w-full h-full object-cover object-top transition-transform duration-700 group-hover:scale-105 grayscale-0"
                     />
                   </div>
 

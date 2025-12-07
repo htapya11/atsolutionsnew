@@ -121,7 +121,7 @@ export function Services() {
                     <img 
                       src={service.image} 
                       alt={service.title}
-                      className="w-full h-full object-cover transform grayscale-0 md:grayscale md:group-hover:grayscale-0 md:group-hover:scale-110 transition-all duration-1000 ease-out opacity-80 md:opacity-60 md:group-hover:opacity-80"
+                      className="w-full h-full object-cover transform scale-100 group-hover:scale-110 transition-all duration-1000 ease-out opacity-80 group-hover:opacity-100"
                     />
                   </div>
 

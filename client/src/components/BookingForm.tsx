@@ -13,7 +13,6 @@ const formSchema = z.object({
   name: z.string().min(2, { message: "Name must be at least 2 characters." }),
   company: z.string().min(2, { message: "Company name is required." }),
   email: z.string().email({ message: "Please enter a valid email address." }),
-  service: z.string({ required_error: "Please select a service." }),
   message: z.string().min(10, { message: "Please tell us a bit more about your needs." }),
 });
 
@@ -87,30 +86,6 @@ export function BookingForm() {
                 <FormControl>
                   <Input placeholder="john@example.com" {...field} className="bg-white/5 border-white/10 text-white focus:border-white/30 h-12 rounded-none" />
                 </FormControl>
-                <FormMessage />
-              </FormItem>
-            )}
-          />
-
-          <FormField
-            control={form.control}
-            name="service"
-            render={({ field }) => (
-              <FormItem>
-                <FormLabel className="text-white/70">Area of Interest</FormLabel>
-                <Select onValueChange={field.onChange} defaultValue={field.value}>
-                  <FormControl>
-                    <SelectTrigger className="bg-white/5 border-white/10 text-white focus:border-white/30 h-12 rounded-none">
-                      <SelectValue placeholder="Select a service focus" />
-                    </SelectTrigger>
-                  </FormControl>
-                  <SelectContent className="bg-[#0a0a0a] border-white/10 text-white">
-                    <SelectItem value="automation">Workflow Architecture</SelectItem>
-                    <SelectItem value="growth">Growth Engines</SelectItem>
-                    <SelectItem value="intelligence">Strategic Intelligence</SelectItem>
-                    <SelectItem value="other">Other / Custom</SelectItem>
-                  </SelectContent>
-                </Select>
                 <FormMessage />
               </FormItem>
             )}
