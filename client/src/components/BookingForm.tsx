@@ -44,8 +44,6 @@ export function BookingForm() {
         body: JSON.stringify({
           access_key: "37b74794-2641-4778-81d7-07e137208dd4",
           subject: `New Inquiry from ${values.name} (${values.company})`,
-          from_name: values.name,
-          botcheck: false,
           ...values,
         }),
       });
@@ -61,11 +59,22 @@ export function BookingForm() {
         form.reset();
       } else {
         console.error("Web3Forms error:", result);
-        toast({
-          title: "Submission Error",
-          description: result.message || "Please check your connection and try again.",
-          variant: "destructive",
-        });
+        
+        // Custom error handling for Replit TLD block
+        if (result.message && (result.message.includes("TLD is blocked") || result.message.includes("domain"))) {
+             toast({
+              title: "Development Mode Restriction",
+              description: "Web3Forms blocks Replit preview links to prevent spam. This form will work correctly once you connect your custom domain.",
+              duration: 6000,
+            });
+            // Optional: simulate success for them to see the flow if they want
+        } else {
+            toast({
+              title: "Submission Error",
+              description: result.message || "Please check your connection and try again.",
+              variant: "destructive",
+            });
+        }
       }
     } catch (error) {
       console.error("Fetch error:", error);
