@@ -6,7 +6,6 @@ export function Booking() {
   return (
     <div className="min-h-screen bg-background flex flex-col">
       <Navigation />
-      
       <div className="flex-grow pt-32 pb-20 container mx-auto px-6 flex items-center justify-center">
         <div className="w-full grid grid-cols-1 lg:grid-cols-12 gap-12">
           <div className="lg:col-span-5 text-white flex flex-col justify-center">
@@ -22,7 +21,8 @@ export function Booking() {
               </div>
               <div>
                 <h3 className="text-sm font-mono uppercase tracking-widest text-white/60 mb-2">Contact</h3>
-                <p className="text-xl">saif@atsolutions.ai</p>
+                <p className="text-xl">saif@atsolutionsai.com
+</p>
               </div>
             </div>
           </div>
@@ -32,7 +32,6 @@ export function Booking() {
           </div>
         </div>
       </div>
-      
       <Footer />
     </div>
   );
