@@ -15,7 +15,6 @@ export function Hero() {
         />
         <div className="absolute inset-0 bg-gradient-to-b from-background/80 via-background/40 to-background" />
       </div>
-
       {/* Content */}
       <div className="container relative z-10 px-6 mx-auto text-center">
         <motion.div
@@ -50,10 +49,7 @@ export function Hero() {
           animate={{ opacity: 1, y: 0 }}
           transition={{ duration: 0.8, delay: 0.6 }}
           className="max-w-2xl mx-auto text-lg md:text-xl text-white/60 mb-10 font-light leading-relaxed"
-        >
-          We craft bespoke AI workflows that automate the mundane and amplify the extraordinary. 
-          Tailored solutions for growth focused enterprises.
-        </motion.p>
+        >We craft AI workflows that automate the mundane and amplify the extraordinary. Tailored solutions for growth focused enterprises.</motion.p>
 
         <motion.div
           initial={{ opacity: 0, y: 20 }}
