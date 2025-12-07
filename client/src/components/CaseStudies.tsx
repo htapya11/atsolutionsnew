@@ -45,7 +45,7 @@ export function CaseStudies() {
             <span className="text-xs font-mono uppercase tracking-widest text-white/60 mb-4 block">Proven Impact</span>
             <h2 className="text-4xl md:text-5xl font-serif text-white">Case Studies</h2>
           </div>
-          <p className="text-white/60 max-w-md mt-6 md:mt-0 text-center md:text-right hidden md:block mx-auto md:mx-0">
+          <p className="text-white/60 max-w-md mt-6 md:mt-0 text-center md:text-right block mx-auto md:mx-0">
             Active implementations delivering value. <br/>
             Results projected based on initial pilot data.
           </p>
