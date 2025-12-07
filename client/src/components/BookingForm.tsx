@@ -8,6 +8,7 @@ import { Textarea } from "@/components/ui/textarea";
 import { Select, SelectContent, SelectItem, SelectTrigger, SelectValue } from "@/components/ui/select";
 import { useToast } from "@/hooks/use-toast";
 import { motion } from "framer-motion";
+import { useState } from "react";
 
 const formSchema = z.object({
   name: z.string().min(2, { message: "Name must be at least 2 characters." }),
@@ -28,13 +29,48 @@ export function BookingForm() {
     },
   });
 
-  function onSubmit(values: z.infer<typeof formSchema>) {
-    console.log(values);
-    toast({
-      title: "Request Sent",
-      description: "We will review your inquiry and contact you shortly to schedule a consultation.",
-    });
-    form.reset();
+  const [isSubmitting, setIsSubmitting] = useState(false);
+
+  async function onSubmit(values: z.infer<typeof formSchema>) {
+    setIsSubmitting(true);
+    try {
+      const response = await fetch("https://api.web3forms.com/submit", {
+        method: "POST",
+        headers: {
+          "Content-Type": "application/json",
+          Accept: "application/json",
+        },
+        body: JSON.stringify({
+          access_key: "37b74794-2641-4778-81d7-07e137208dd4",
+          subject: `New Inquiry from ${values.name} (${values.company})`,
+          ...values,
+        }),
+      });
+
+      const result = await response.json();
+
+      if (result.success) {
+        toast({
+          title: "Request Sent",
+          description: "We will review your inquiry and contact you shortly to schedule a consultation.",
+        });
+        form.reset();
+      } else {
+        toast({
+          title: "Something went wrong",
+          description: result.message || "Please try again later.",
+          variant: "destructive",
+        });
+      }
+    } catch (error) {
+      toast({
+        title: "Error",
+        description: "Failed to send message. Please try again later.",
+        variant: "destructive",
+      });
+    } finally {
+      setIsSubmitting(false);
+    }
   }
 
   return (
@@ -109,8 +145,8 @@ export function BookingForm() {
             )}
           />
 
-          <Button type="submit" className="w-full bg-white text-black hover:bg-gray-200 h-12 rounded-none text-base font-medium transition-all mt-4">
-            Submit Inquiry
+          <Button type="submit" disabled={isSubmitting} className="w-full bg-white text-black hover:bg-gray-200 h-12 rounded-none text-base font-medium transition-all mt-4">
+            {isSubmitting ? "Sending..." : "Submit Inquiry"}
           </Button>
         </form>
       </Form>
