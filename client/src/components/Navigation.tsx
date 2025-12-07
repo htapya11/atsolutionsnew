@@ -171,7 +171,7 @@ export function Navigation() {
               </Link>
               
               <div className="absolute bottom-12 text-white/30 text-xs font-mono uppercase tracking-widest">
-                A&T Solutions © 2025
+                A&T Solutions © 2026
               </div>
             </div>
           </motion.div>

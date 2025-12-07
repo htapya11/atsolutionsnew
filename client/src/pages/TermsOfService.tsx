@@ -15,7 +15,7 @@ export function TermsOfService() {
           className="max-w-4xl mx-auto"
         >
           <h1 className="text-4xl md:text-5xl font-serif text-white mb-8">Terms of Service</h1>
-          <p className="text-white/60 mb-8">Last Updated: December 2025</p>
+          <p className="text-white/60 mb-8">Last Updated: December 2026</p>
           
           <div className="space-y-8 text-white/80 font-light leading-relaxed">
             <section>

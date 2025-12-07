@@ -27,7 +27,7 @@ export function Privacy() {
               </span>
               <h1 className="text-5xl md:text-6xl font-serif text-white mb-6">Privacy Policy</h1>
               <p className="text-white/40 font-mono text-xs uppercase tracking-widest">
-                Effective: November 2025
+                Effective: November 2026
               </p>
             </div>
 
@@ -147,7 +147,7 @@ export function Privacy() {
               
               <div className="text-center pt-20 pb-10">
                 <p className="text-white/20 text-xs font-mono uppercase tracking-widest">
-                  © 2025 A&T AI Solutions LLC • Incorporated in New Jersey
+                  © 2026 A&T AI Solutions LLC • Incorporated in New Jersey
                 </p>
               </div>
             </div>

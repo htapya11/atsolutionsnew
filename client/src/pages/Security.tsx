@@ -28,7 +28,7 @@ export function Security() {
               </span>
               <h1 className="text-4xl md:text-6xl font-serif text-white mb-6">Security & Data Processing</h1>
               <p className="text-white/40 font-mono text-xs uppercase tracking-widest">
-                Last Updated: November 2025
+                Last Updated: November 2026
               </p>
             </div>
 
@@ -200,7 +200,7 @@ export function Security() {
               </div>
               
               <div className="mt-12 text-white/20 text-xs font-mono uppercase tracking-widest">
-                © 2025 A&T AI Solutions LLC • Incorporated in New Jersey
+                © 2026 A&T AI Solutions LLC • Incorporated in New Jersey
               </div>
             </div>
 
