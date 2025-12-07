@@ -20,8 +20,11 @@ export function Footer() {
           <div>
             <h4 className="text-white font-medium mb-6 tracking-wide">Sitemap</h4>
             <ul className="space-y-4">
-              <li><Link href="/solutions"><a className="text-white/60 hover:text-white transition-colors text-sm">Solutions</a></Link></li>
-              <li><Link href="/articles"><a className="text-white/60 hover:text-white transition-colors text-sm">Insights</a></Link></li>
+              <li><a href="/#solutions" className="text-white/60 hover:text-white transition-colors text-sm">Solutions</a></li>
+              <li><a href="/#case-studies" className="text-white/60 hover:text-white transition-colors text-sm">Case Studies</a></li>
+              <li><a href="/#methodology" className="text-white/60 hover:text-white transition-colors text-sm">Our Process</a></li>
+              <li><a href="/#team" className="text-white/60 hover:text-white transition-colors text-sm">Leadership</a></li>
+              <li><a href="/#faq" className="text-white/60 hover:text-white transition-colors text-sm">Common Inquiries</a></li>
               <li><Link href="/book"><a className="text-white/60 hover:text-white transition-colors text-sm">Inquire</a></Link></li>
             </ul>
           </div>

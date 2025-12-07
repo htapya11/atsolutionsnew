@@ -40,16 +40,21 @@ export function Navigation() {
 
           {/* Desktop Menu */}
           <div className="hidden md:flex items-center space-x-8">
-            <Link href="/solutions">
-              <a className={cn("text-sm font-medium transition-colors hover:text-white", location === "/solutions" ? "text-white" : "text-white/60")}>
-                Solutions
-              </a>
-            </Link>
-            <Link href="/articles">
-              <a className={cn("text-sm font-medium transition-colors hover:text-white", location === "/articles" ? "text-white" : "text-white/60")}>
-                Insights
-              </a>
-            </Link>
+            <a href="/#solutions" className={cn("text-sm font-medium transition-colors hover:text-white", location === "/#solutions" ? "text-white" : "text-white/60")}>
+              Solutions
+            </a>
+            <a href="/#case-studies" className={cn("text-sm font-medium transition-colors hover:text-white", location === "/#case-studies" ? "text-white" : "text-white/60")}>
+              Case Studies
+            </a>
+            <a href="/#methodology" className={cn("text-sm font-medium transition-colors hover:text-white", location === "/#methodology" ? "text-white" : "text-white/60")}>
+              Our Process
+            </a>
+            <a href="/#team" className={cn("text-sm font-medium transition-colors hover:text-white", location === "/#team" ? "text-white" : "text-white/60")}>
+              Leadership
+            </a>
+            <a href="/#faq" className={cn("text-sm font-medium transition-colors hover:text-white", location === "/#faq" ? "text-white" : "text-white/60")}>
+              Common Inquiries
+            </a>
             <Link href="/book">
               <Button variant="outline" className="border-white/20 bg-transparent text-white hover:bg-white hover:text-black transition-all duration-300 font-sans tracking-wide shimmer-btn">
                 Inquire
@@ -78,19 +83,24 @@ export function Navigation() {
             className="fixed inset-0 z-40 bg-black/95 backdrop-blur-xl md:hidden flex flex-col items-center justify-center"
           >
             <div className="flex flex-col items-center space-y-8 w-full px-8">
-              <Link href="/solutions">
-                <a className={cn("text-2xl font-serif font-medium transition-colors", location === "/solutions" ? "text-white" : "text-white/60")}>
-                  Solutions
-                </a>
-              </Link>
-              <Link href="/articles">
-                <a className={cn("text-2xl font-serif font-medium transition-colors", location === "/articles" ? "text-white" : "text-white/60")}>
-                  Insights
-                </a>
-              </Link>
+              <a href="/#solutions" className="text-2xl font-serif font-medium transition-colors text-white/60 hover:text-white" onClick={() => setIsMobileMenuOpen(false)}>
+                Solutions
+              </a>
+              <a href="/#case-studies" className="text-2xl font-serif font-medium transition-colors text-white/60 hover:text-white" onClick={() => setIsMobileMenuOpen(false)}>
+                Case Studies
+              </a>
+              <a href="/#methodology" className="text-2xl font-serif font-medium transition-colors text-white/60 hover:text-white" onClick={() => setIsMobileMenuOpen(false)}>
+                Our Process
+              </a>
+              <a href="/#team" className="text-2xl font-serif font-medium transition-colors text-white/60 hover:text-white" onClick={() => setIsMobileMenuOpen(false)}>
+                Leadership
+              </a>
+              <a href="/#faq" className="text-2xl font-serif font-medium transition-colors text-white/60 hover:text-white" onClick={() => setIsMobileMenuOpen(false)}>
+                Common Inquiries
+              </a>
               <div className="w-16 h-[1px] bg-white/10 my-4"></div>
               <Link href="/book">
-                <Button size="lg" className="w-full max-w-xs bg-white text-black hover:bg-gray-200 text-lg h-14 shimmer-btn">
+                <Button size="lg" className="w-full max-w-xs bg-white text-black hover:bg-gray-200 text-lg h-14 shimmer-btn" onClick={() => setIsMobileMenuOpen(false)}>
                   Start Inquiry
                 </Button>
               </Link>
