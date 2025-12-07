@@ -38,7 +38,7 @@ export function BookingForm() {
   }
 
   return (
-    <div className="w-full max-w-2xl mx-auto p-8 md:p-12 glass-card rounded-none relative overflow-hidden">
+    <div className="w-full max-w-2xl mx-auto p-8 md:p-12 glass-card rounded-none relative overflow-hidden text-center md:text-left">
       <div className="absolute top-0 left-0 w-1 h-full bg-gradient-to-b from-white/50 to-transparent"></div>
       
       <div className="mb-8">
