@@ -6,7 +6,7 @@ import saifImg from "@assets/saif_1764815570225.jpg";
 const team = [
   {
     name: "Saif Abbas",
-    role: "Co Founder",
+    role: "Co-Founder",
     education: "B.S. Data Science & Finance, Rutgers",
     bio: "Saif combines his expertise in data science and finance to deliver data driven AI solutions. His unique background enables him to understand both the technical and business aspects of AI implementation.",
     skills: ["AI/ML", "Data Science", "Cloud Computing", "DevOps", "MERN Stack"],
@@ -18,14 +18,13 @@ const team = [
       "Full stack developer with MERN stack"
     ],
     links: {
-      linkedin: "#",
-      github: "#",
+      linkedin: "https://www.linkedin.com/in/saifuddin-abbas",
       email: "mailto:saif@atsolutions.ai"
     }
   },
   {
     name: "Huzefa Tapya",
-    role: "Co Founder",
+    role: "Co-Founder",
     education: "B.S. Computer Science, Rutgers",
     bio: "Huzefa is a passionate technologist with expertise in building AI powered solutions. With a strong background in computer science from Rutgers University, he specializes in creating intelligent agents and full stack applications that solve real business problems.",
     skills: ["AI Agents", "Full Stack", "Python/JS", "LangChain", "FastAPI"],
@@ -37,8 +36,7 @@ const team = [
       "Full stack developer proficient in modern web technologies"
     ],
     links: {
-      linkedin: "#",
-      github: "#",
+      linkedin: "https://www.linkedin.com/in/huzefa-tapya",
       email: "mailto:huzefa@atsolutions.ai"
     }
   }
@@ -121,11 +119,8 @@ export function Team() {
 
                     <div className="mt-auto pt-6 border-t border-white/5 flex justify-between items-center">
                       <div className="flex space-x-4">
-                        <a href={member.links.linkedin} className="text-white/60 hover:text-white transition-colors">
+                        <a href={member.links.linkedin} className="text-white/60 hover:text-white transition-colors" target="_blank" rel="noopener noreferrer">
                           <Linkedin size={18} strokeWidth={1.5} />
-                        </a>
-                        <a href={member.links.github} className="text-white/60 hover:text-white transition-colors">
-                          <Github size={18} strokeWidth={1.5} />
                         </a>
                         <a href={member.links.email} className="text-white/60 hover:text-white transition-colors">
                           <Mail size={18} strokeWidth={1.5} />

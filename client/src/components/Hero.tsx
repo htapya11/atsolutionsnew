@@ -66,7 +66,7 @@ export function Hero() {
               Schedule Consultation
             </Button>
           </Link>
-          <Link href="/solutions">
+          <Link href="/#methodology">
             <Button size="lg" variant="outline" className="min-w-[180px] border-white/20 text-white hover:bg-white/10 transition-colors rounded-none text-base h-12 bg-transparent">
               Explore Methodology
             </Button>

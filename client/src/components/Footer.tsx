@@ -20,7 +20,6 @@ export function Footer() {
           <div>
             <h4 className="text-white font-medium mb-6 tracking-wide">Sitemap</h4>
             <ul className="space-y-4">
-              <li><Link href="/"><a className="text-white/60 hover:text-white transition-colors text-sm">Agency</a></Link></li>
               <li><Link href="/solutions"><a className="text-white/60 hover:text-white transition-colors text-sm">Solutions</a></Link></li>
               <li><Link href="/articles"><a className="text-white/60 hover:text-white transition-colors text-sm">Insights</a></Link></li>
               <li><Link href="/book"><a className="text-white/60 hover:text-white transition-colors text-sm">Inquire</a></Link></li>
@@ -30,9 +29,8 @@ export function Footer() {
           <div>
             <h4 className="text-white font-medium mb-6 tracking-wide">Connect</h4>
             <ul className="space-y-4">
-              <li><a href="#" className="text-white/60 hover:text-white transition-colors text-sm">Twitter / X</a></li>
-              <li><a href="#" className="text-white/60 hover:text-white transition-colors text-sm">LinkedIn</a></li>
               <li><a href="mailto:saif@atsolutionsai.com" className="text-white/60 hover:text-white transition-colors text-sm">saif@atsolutionsai.com</a></li>
+              <li><a href="mailto:huzefa@atsolutionsai.com" className="text-white/60 hover:text-white transition-colors text-sm">huzefa@atsolutionsai.com</a></li>
             </ul>
           </div>
         </div>

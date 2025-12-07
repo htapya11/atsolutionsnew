@@ -40,11 +40,6 @@ export function Navigation() {
 
           {/* Desktop Menu */}
           <div className="hidden md:flex items-center space-x-8">
-            <Link href="/">
-              <a className={cn("text-sm font-medium transition-colors hover:text-white", location === "/" ? "text-white" : "text-white/60")}>
-                Agency
-              </a>
-            </Link>
             <Link href="/solutions">
               <a className={cn("text-sm font-medium transition-colors hover:text-white", location === "/solutions" ? "text-white" : "text-white/60")}>
                 Solutions
@@ -83,11 +78,6 @@ export function Navigation() {
             className="fixed inset-0 z-40 bg-black/95 backdrop-blur-xl md:hidden flex flex-col items-center justify-center"
           >
             <div className="flex flex-col items-center space-y-8 w-full px-8">
-              <Link href="/">
-                <a className={cn("text-2xl font-serif font-medium transition-colors", location === "/" ? "text-white" : "text-white/60")}>
-                  Agency
-                </a>
-              </Link>
               <Link href="/solutions">
                 <a className={cn("text-2xl font-serif font-medium transition-colors", location === "/solutions" ? "text-white" : "text-white/60")}>
                   Solutions
