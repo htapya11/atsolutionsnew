@@ -9,14 +9,54 @@ export function Navigation() {
   const [scrolled, setScrolled] = useState(false);
   const [location] = useLocation();
   const [isMobileMenuOpen, setIsMobileMenuOpen] = useState(false);
+  const [activeSection, setActiveSection] = useState("");
 
   useEffect(() => {
     const handleScroll = () => {
       setScrolled(window.scrollY > 20);
+
+      // Only check sections if we're on the home page
+      if (location === "/") {
+        const sections = ["solutions", "case-studies", "methodology", "team", "faq"];
+        let currentSection = "";
+
+        for (const section of sections) {
+          const element = document.getElementById(section);
+          if (element) {
+            const rect = element.getBoundingClientRect();
+            // Consider a section active if it's near the top (with some offset for the navbar)
+            // or if it takes up most of the viewport
+            if (rect.top <= 100 && rect.bottom >= 100) {
+              currentSection = section;
+              break;
+            }
+          }
+        }
+        
+        // If we found a section, update state. But don't clear if we're just scrolling between
+        // sections to avoid flickering active states.
+        if (currentSection) {
+          setActiveSection(currentSection);
+        } else if (window.scrollY < 100) {
+          // At the very top, clear active section
+          setActiveSection("");
+        }
+      }
     };
+    
     window.addEventListener("scroll", handleScroll);
+    // Initial check
+    handleScroll();
+    
     return () => window.removeEventListener("scroll", handleScroll);
-  }, []);
+  }, [location]);
+
+  // Sync hash with active section if it changes from URL (e.g. initial load or click)
+  useEffect(() => {
+    if (location === "/" && window.location.hash) {
+      setActiveSection(window.location.hash.substring(1));
+    }
+  }, [location]);
 
   // Close mobile menu when location changes
   useEffect(() => {
@@ -57,24 +97,24 @@ export function Navigation() {
 
           {/* Desktop Menu */}
           <div className="hidden md:flex items-center space-x-8">
-            <a href="/#solutions" className={cn("text-sm font-medium transition-colors hover:text-white", location === "/" && window.location.hash === "#solutions" ? "text-white" : "text-white/60")}>
+            <a href="/#solutions" className={cn("text-sm font-medium transition-colors hover:text-white", location === "/" && activeSection === "solutions" ? "text-white" : "text-white/60")}>
               Solutions
             </a>
-            <a href="/#case-studies" className={cn("text-sm font-medium transition-colors hover:text-white", location === "/" && window.location.hash === "#case-studies" ? "text-white" : "text-white/60")}>
+            <a href="/#case-studies" className={cn("text-sm font-medium transition-colors hover:text-white", location === "/" && activeSection === "case-studies" ? "text-white" : "text-white/60")}>
               Case Studies
             </a>
-            <a href="/#methodology" className={cn("text-sm font-medium transition-colors hover:text-white", location === "/" && window.location.hash === "#methodology" ? "text-white" : "text-white/60")}>
+            <a href="/#methodology" className={cn("text-sm font-medium transition-colors hover:text-white", location === "/" && activeSection === "methodology" ? "text-white" : "text-white/60")}>
               Our Process
             </a>
-            <a href="/#team" className={cn("text-sm font-medium transition-colors hover:text-white", location === "/" && window.location.hash === "#team" ? "text-white" : "text-white/60")}>
+            <a href="/#team" className={cn("text-sm font-medium transition-colors hover:text-white", location === "/" && activeSection === "team" ? "text-white" : "text-white/60")}>
               Leadership
             </a>
-            <a href="/#faq" className={cn("text-sm font-medium transition-colors hover:text-white", location === "/" && window.location.hash === "#faq" ? "text-white" : "text-white/60")}>
+            <a href="/#faq" className={cn("text-sm font-medium transition-colors hover:text-white", location === "/" && activeSection === "faq" ? "text-white" : "text-white/60")}>
               Common Inquiries
             </a>
             <Link href="/book">
               <Button 
-                variant="outline" 
+                variant="outline"  
                 className="border-white/20 bg-transparent text-white hover:bg-white hover:text-black transition-all duration-300 font-sans tracking-wide shimmer-btn"
                 onClick={handleInquireClick}
               >
