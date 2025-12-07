@@ -69,7 +69,7 @@ export function CaseStudies() {
                     <img 
                       src={study.image} 
                       alt={study.title}
-                      className="w-full h-full object-cover grayscale-0 md:grayscale transition-all duration-700 md:group-hover:grayscale-0 md:group-hover:scale-105"
+                      className="w-full h-full object-cover grayscale-0 transition-all duration-700 md:group-hover:scale-105"
                     />
 
                     {/* Overlay Content */}
@@ -106,7 +106,7 @@ export function CaseStudies() {
                     <img 
                       src={study.image} 
                       alt={study.title}
-                      className="w-full h-full object-cover grayscale"
+                      className="w-full h-full object-cover grayscale-0"
                     />
                   </div>
 

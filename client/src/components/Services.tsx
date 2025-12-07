@@ -167,7 +167,7 @@ export function Services() {
                       <img 
                         src={service.image} 
                         alt={service.title}
-                        className="w-full h-full object-cover grayscale"
+                        className="w-full h-full object-cover grayscale-0"
                       />
                       <div className="absolute bottom-6 left-6 z-20">
                         <service.icon className="w-8 h-8 text-white mb-2" />
