@@ -93,7 +93,7 @@ export function Team() {
                       alt={member.name}
                       className={cn(
                         "w-full h-full object-cover object-top transition-transform duration-700 group-hover:scale-105 grayscale-0",
-                        member.name.includes("Huzefa") ? "scale-125 origin-top md:scale-100" : ""
+                        member.name.includes("Huzefa") ? "scale-125 origin-top" : ""
                       )}
                     />
                   </div>
