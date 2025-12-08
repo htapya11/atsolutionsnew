@@ -24,10 +24,10 @@ const cases = [
     title: "Law Firm",
     subtitle: "Attorney Referral Automation",
     industry: "Legal Services",
-    problem: "A NJ law firm was spending 20 to 30 minutes daily on manual lead generation research. Their most effective channel (attorney referrals) converted at 25%, but scaling manually was unsustainable.",
+    problem: "A NJ law firm was spending 20-30 minutes daily on manual lead generation research. Their most effective channel (attorney referrals) converted at 25%, but scaling manually was unsustainable.",
     solution: "We built an AI referral network system that scans databases, scores potential sources based on 50+ signals (practice area, workload), and generates hyper personalized outreach emails for review.",
     impact: [
-      { label: "Hours Saved Monthly", value: "15 to 20", icon: Clock },
+      { label: "Hours Saved Monthly", value: "15-20", icon: Clock },
       { label: "Outreach Volume", value: "5x", icon: TrendingUp },
       { label: "Monthly Revenue", value: "+$1.5k", icon: ArrowUpRight }
     ],
@@ -114,7 +114,6 @@ export function CaseStudies() {
                   <div className="w-full lg:w-2/3 p-8 lg:p-12 space-y-8 bg-background">
                     <DialogHeader>
                       <div className="flex items-center gap-3 mb-4">
-                         <span className="w-8 h-[1px] bg-white/30"></span>
                          <span className="text-xs font-mono uppercase tracking-widest text-white/60">{study.industry}</span>
                       </div>
                       <DialogTitle className="text-3xl md:text-4xl font-serif text-white mb-2">
