@@ -61,7 +61,7 @@ const services = [
     details: [
       {
         title: "Knowledge Retrieval (RAG)",
-        desc: "Securely chat with your entire company history—contracts, emails, and reports—without data leaving your private cloud."
+        desc: "Securely chat with your entire company history including contracts, emails, and reports without data leaving your private cloud."
       },
       {
         title: "Predictive Analytics",
