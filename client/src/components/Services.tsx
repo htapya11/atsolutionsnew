@@ -17,7 +17,7 @@ const services = [
     details: [
       {
         title: "Intelligent Document Processing",
-        desc: "Automated data extraction from invoices, contracts, and forms with human-in-the-loop validation."
+        desc: "Automated data extraction from invoices, contracts, and forms with human in the loop validation."
       },
       {
         title: "ERP Integration & Sync",
@@ -39,15 +39,15 @@ const services = [
     details: [
       {
         title: "Outbound Campaign Automation",
-        desc: "Automated email sequences with personalized messaging, dynamic follow-ups, and intent-based lead scoring."
+        desc: "Automated email sequences with personalized messaging, dynamic follow ups, and intent based lead scoring."
       },
       {
         title: "Social Media Campaign Automation",
-        desc: "Consistent multi-platform presence with automated content generation, scheduling, and engagement tracking."
+        desc: "Consistent multi platform presence with automated content generation, scheduling, and engagement tracking."
       },
       {
         title: "CRM Enrichment Pipelines",
-        desc: "Real-time data enrichment for prospect lists, ensuring your sales team always has the full context."
+        desc: "Real time data enrichment for prospect lists, ensuring your sales team always has the full context."
       }
     ]
   },
@@ -65,7 +65,7 @@ const services = [
       },
       {
         title: "Predictive Analytics",
-        desc: "AI-driven forecasting models for inventory management, cash flow projection, and market trend analysis."
+        desc: "AI driven forecasting models for inventory management, cash flow projection, and market trend analysis."
       },
       {
         title: "Competitive Intelligence",
