@@ -80,12 +80,12 @@ export function Team() {
               whileInView={{ opacity: 1, y: 0 }}
               transition={{ duration: 0.7, delay: index * 0.2 }}
               viewport={{ once: true }}
-              className="group"
+              className="group h-full"
             >
-              <div className="bg-white/5 border border-white/10 backdrop-blur-sm overflow-hidden transition-all duration-500 hover:border-white/20 hover:bg-white/[0.07]">
-                <div className="flex flex-col md:flex-row">
+              <div className="bg-white/5 border border-white/10 backdrop-blur-sm overflow-hidden transition-all duration-500 hover:border-white/20 hover:bg-white/[0.07] h-full">
+                <div className="flex flex-col md:flex-row h-full">
                   {/* Image Section */}
-                  <div className="md:w-2/5 relative h-80 md:h-auto overflow-hidden">
+                  <div className="md:w-2/5 relative h-80 md:h-full overflow-hidden">
                     <div className="absolute inset-0 bg-gradient-to-t from-black/60 to-transparent z-10 md:hidden"></div>
                     <img 
                       src={member.image} 
