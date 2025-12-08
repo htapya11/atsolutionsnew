@@ -1,6 +1,6 @@
 import { motion } from "framer-motion";
 import { Github, Linkedin, Mail, Code2, Database, Cpu, Globe, Terminal, Server } from "lucide-react";
-import huzefaImg from "@assets/image_1765157124716.png";
+import huzefaImg from "@assets/Screenshot_2025-12-07_at_8.27.28_PM_1765157251951.png";
 import saifImg from "@assets/saif_blue_background_1765155288846.png";
 import { cn } from "@/lib/utils";
 
@@ -93,7 +93,7 @@ export function Team() {
                       alt={member.name}
                       className={cn(
                         "w-full h-full object-cover object-top transition-transform duration-700 group-hover:scale-105 grayscale-0",
-                        member.name.includes("Huzefa") ? "scale-125 origin-top" : ""
+                        // member.name.includes("Huzefa") ? "scale-125 origin-top" : ""
                       )}
                     />
                   </div>
