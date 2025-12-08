@@ -1,6 +1,6 @@
 import { motion } from "framer-motion";
 import { Github, Linkedin, Mail, Code2, Database, Cpu, Globe, Terminal, Server } from "lucide-react";
-import huzefaImg from "@assets/huzefa_blue_background_1765155288847.png";
+import huzefaImg from "@assets/huzefa_blue_background-Picsart-AiImageEnhancer_1765158104236.png";
 import saifImg from "@assets/saif_blue_background_1765155288846.png";
 import { cn } from "@/lib/utils";
 
