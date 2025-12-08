@@ -7,10 +7,10 @@ import medicalImg from "@assets/generated_images/abstract_medical_data_flow.png"
 
 const cases = [
   {
-    title: "Physical Therapy Practice",
+    title: "Physical Therapy Clinic",
     subtitle: "Claims Processing Automation",
     industry: "Healthcare",
-    problem: "A growing practice processing hundreds of claims monthly faced a 15% denial rate, translating to ~$34k in annual revenue leakage. Staff were bogged down by manual submissions and appeals.",
+    problem: "A growing clinic processing hundreds of claims monthly faced a 15% denial rate, translating to ~$34k in annual revenue leakage. Staff were bogged down by manual submissions and appeals.",
     solution: "We developed an intelligent claims automation system that validates claims pre submission, flags issues, automates follow ups, and tracks denial patterns—all while maintaining full HIPAA compliance.",
     impact: [
       { label: "Revenue Recovered", value: "$34k/yr", icon: ArrowUpRight },
@@ -21,7 +21,7 @@ const cases = [
     tags: ["HIPAA", "Revenue Cycle", "Validation"]
   },
   {
-    title: "Law Practice",
+    title: "Law Firm",
     subtitle: "Attorney Referral Automation",
     industry: "Legal Services",
     problem: "A NJ law firm was spending 20 to 30 minutes daily on manual lead generation research. Their most effective channel (attorney referrals) converted at 25%, but scaling manually was unsustainable.",
