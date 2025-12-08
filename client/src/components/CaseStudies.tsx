@@ -21,10 +21,10 @@ const cases = [
     tags: ["HIPAA", "Revenue Cycle", "Validation"]
   },
   {
-    title: "Solo Law Practice",
+    title: "Law Practice",
     subtitle: "Attorney Referral Automation",
     industry: "Legal Services",
-    problem: "A NJ solo practitioner was spending 20 to 30 minutes daily on manual lead generation research. Their most effective channel (attorney referrals) converted at 25%, but scaling manually was unsustainable.",
+    problem: "A NJ law firm was spending 20 to 30 minutes daily on manual lead generation research. Their most effective channel (attorney referrals) converted at 25%, but scaling manually was unsustainable.",
     solution: "We built an AI referral network system that scans databases, scores potential sources based on 50+ signals (practice area, workload), and generates hyper personalized outreach emails for review.",
     impact: [
       { label: "Hours Saved Monthly", value: "15 to 20", icon: Clock },
