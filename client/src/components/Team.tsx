@@ -20,7 +20,7 @@ const team = [
     ],
     links: {
       linkedin: "https://www.linkedin.com/in/saifuddin-abbas",
-      email: "mailto:saif@atsolutions.ai"
+      email: "mailto:saif@atsolutionsai.com"
     }
   },
   {
@@ -38,7 +38,7 @@ const team = [
     ],
     links: {
       linkedin: "https://www.linkedin.com/in/huzefa-tapya",
-      email: "mailto:huzefa@atsolutions.ai"
+      email: "mailto:huzefa@atsolutionsai.com"
     }
   }
 ];
