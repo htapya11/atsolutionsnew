@@ -49,7 +49,7 @@ export function Hero() {
           animate={{ opacity: 1, y: 0 }}
           transition={{ duration: 0.8, delay: 0.6 }}
           className="max-w-2xl mx-auto text-lg md:text-xl text-white/60 mb-10 font-light leading-relaxed"
-        >Automating administrative workflows and patient intake for Healthcare and Back Office operations.</motion.p>
+        >Automating admin workflows and client intake for professional service businesses.</motion.p>
 
         <motion.div
           initial={{ opacity: 0, y: 20 }}
