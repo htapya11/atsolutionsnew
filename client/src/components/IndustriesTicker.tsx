@@ -1,5 +1,5 @@
 import { motion } from "framer-motion";
-import { Briefcase, Building2, Scale, Stethoscope, Truck, ShoppingBag, Calculator, Zap, Droplet, Thermometer, Hammer } from "lucide-react";
+import { Briefcase, Building2, Scale, Stethoscope, Truck, ShoppingBag, Calculator, ClipboardList } from "lucide-react";
 
 const industries = [
   { name: "Legal", icon: Scale },
@@ -7,10 +7,7 @@ const industries = [
   { name: "Accounting", icon: Calculator },
   { name: "Real Estate", icon: Building2 },
   { name: "Logistics", icon: Truck },
-  { name: "Plumbing", icon: Droplet },
-  { name: "HVAC", icon: Thermometer },
-  { name: "Electrical", icon: Zap },
-  { name: "General Contracting", icon: Hammer },
+  { name: "Back Office", icon: ClipboardList },
   { name: "E-Commerce", icon: ShoppingBag },
 ];
 
