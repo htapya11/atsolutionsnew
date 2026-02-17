@@ -1,16 +1,14 @@
 import { motion } from "framer-motion";
-import { Briefcase, Building2, Scale, Stethoscope, Calculator, Megaphone, Users, Banknote, Ruler, ShieldCheck } from "lucide-react";
+import { Building2, Scale, Stethoscope, Calculator, Megaphone, Users, Banknote, ShieldCheck } from "lucide-react";
 
 const industries = [
   { name: "Legal", icon: Scale },
   { name: "Accounting", icon: Calculator },
-  { name: "Consulting", icon: Briefcase },
   { name: "Real Estate", icon: Building2 },
   { name: "Healthcare", icon: Stethoscope },
   { name: "Marketing", icon: Megaphone },
   { name: "Recruitment", icon: Users },
   { name: "Finance", icon: Banknote },
-  { name: "Architecture", icon: Ruler },
   { name: "Insurance", icon: ShieldCheck },
 ];
 
