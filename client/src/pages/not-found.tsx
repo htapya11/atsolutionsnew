@@ -1,21 +1,49 @@
-import { Card, CardContent } from "@/components/ui/card";
-import { AlertCircle } from "lucide-react";
+import { ArrowRight } from "lucide-react";
+import { Link } from "wouter";
+import { SiteLayout } from "@/components/SiteLayout";
 
 export default function NotFound() {
   return (
-    <div className="min-h-screen w-full flex items-center justify-center bg-gray-50">
-      <Card className="w-full max-w-md mx-4">
-        <CardContent className="pt-6">
-          <div className="flex mb-4 gap-2">
-            <AlertCircle className="h-8 w-8 text-red-500" />
-            <h1 className="text-2xl font-bold text-gray-900">404 Page Not Found</h1>
+    <SiteLayout>
+      <title>Page Not Found | A&T Solutions</title>
+      <section className="at-doc" style={{ paddingBlock: "96px 112px" }}>
+        <div className="at-doc-card" style={{ maxWidth: 560, marginInline: "auto", textAlign: "center" }}>
+          <div className="at-eyebrow" style={{ justifyContent: "center" }}>
+            404 · Page not found
           </div>
-
-          <p className="mt-4 text-sm text-gray-600">
-            Did you forget to add the page to the router?
+          <h1
+            style={{
+              fontSize: "clamp(32px, 4vw, 44px)",
+              lineHeight: 1.15,
+              letterSpacing: "-0.05em",
+              marginBottom: 14,
+            }}
+          >
+            We couldn’t find that page.
+          </h1>
+          <p style={{ marginBottom: 28 }}>
+            The link may be outdated or moved. Head back to the homepage or book a discovery call
+            directly.
           </p>
-        </CardContent>
-      </Card>
-    </div>
+          <div style={{ display: "flex", gap: 16, justifyContent: "center", flexWrap: "wrap" }}>
+            <Link href="/" className="at-cta-btn">
+              Back to home <ArrowRight aria-hidden="true" />
+            </Link>
+            <Link
+              href="/book"
+              className="at-back-link"
+              style={{
+                padding: "10px 18px",
+                border: "1px solid var(--line)",
+                borderRadius: 6,
+                background: "var(--cream)",
+              }}
+            >
+              Book a discovery call
+            </Link>
+          </div>
+        </div>
+      </section>
+    </SiteLayout>
   );
 }

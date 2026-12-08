@@ -8,168 +8,91 @@
   --radius-md: calc(var(--radius) - 2px);
   --radius-lg: var(--radius);
   --radius-xl: calc(var(--radius) + 4px);
-  
+
   --color-background: hsl(var(--background));
   --color-foreground: hsl(var(--foreground));
-  
+
   --color-card: hsl(var(--card));
   --color-card-foreground: hsl(var(--card-foreground));
-  
+
   --color-popover: hsl(var(--popover));
   --color-popover-foreground: hsl(var(--popover-foreground));
-  
+
   --color-primary: hsl(var(--primary));
   --color-primary-foreground: hsl(var(--primary-foreground));
-  
+
   --color-secondary: hsl(var(--secondary));
   --color-secondary-foreground: hsl(var(--secondary-foreground));
-  
+
   --color-muted: hsl(var(--muted));
   --color-muted-foreground: hsl(var(--muted-foreground));
-  
+
   --color-accent: hsl(var(--accent));
   --color-accent-foreground: hsl(var(--accent-foreground));
-  
+
   --color-destructive: hsl(var(--destructive));
   --color-destructive-foreground: hsl(var(--destructive-foreground));
-  
+
   --color-border: hsl(var(--border));
   --color-input: hsl(var(--input));
   --color-ring: hsl(var(--ring));
-  
-  --color-chart-1: hsl(var(--chart-1));
-  --color-chart-2: hsl(var(--chart-2));
-  --color-chart-3: hsl(var(--chart-3));
-  --color-chart-4: hsl(var(--chart-4));
-  --color-chart-5: hsl(var(--chart-5));
-  
-  --font-sans: 'DM Sans', sans-serif;
-  --font-serif: 'Cormorant Garamond', serif;
-  --font-mono: 'JetBrains Mono', monospace;
-  
+
+  --font-sans: 'Inter', -apple-system, BlinkMacSystemFont, sans-serif;
+  --font-display: 'Manrope', -apple-system, BlinkMacSystemFont, sans-serif;
+
   --radius: 0.5rem;
 }
 
-/* DARK BOUTIQUE THEME */
+/* CREAM & FOREST GREEN THEME */
 :root {
-  /* Base - Deep Charcoal/Black */
-  --background: 240 10% 3.9%; /* #09090b */
-  --foreground: 0 0% 98%;
-  
-  /* Card - Slightly lighter black/gray with transparency for glassmorphism */
-  --card: 240 10% 3.9%;
-  --card-foreground: 0 0% 98%;
-  
-  /* Popover */
-  --popover: 240 10% 3.9%;
-  --popover-foreground: 0 0% 98%;
-  
-  /* Primary - Elegant White/Silver or a muted Gold? Let's go with White for stark contrast */
-  --primary: 0 0% 98%;
-  --primary-foreground: 240 5.9% 10%;
-  
-  /* Secondary - Deep muted purple/blue for subtle interactions */
-  --secondary: 240 3.7% 15.9%;
-  --secondary-foreground: 0 0% 98%;
-  
-  /* Muted */
-  --muted: 240 3.7% 15.9%;
-  --muted-foreground: 240 5% 64.9%;
-  
-  /* Accent - Used for hover states, list items, etc. */
-  --accent: 240 3.7% 15.9%;
-  --accent-foreground: 0 0% 98%;
-  
-  /* Destructive */
-  --destructive: 0 62.8% 30.6%;
+  --cream: #f7f6f2;
+  --ink: #25342d;
+  --green: #355c4b;
+  --tint: #e6ede7;
+  --muted-ink: #56635b;
+  --line: #d9dfd8;
+  --surface: #fdfdfb;
+
+  --background: 48 24% 96%; /* #f7f6f2 */
+  --foreground: 152 17% 17%; /* #25342d */
+
+  --card: 60 33% 99%; /* #fdfdfb */
+  --card-foreground: 152 17% 17%;
+
+  --popover: 60 33% 99%;
+  --popover-foreground: 152 17% 17%;
+
+  --primary: 154 27% 28%; /* #355c4b */
+  --primary-foreground: 48 24% 96%;
+
+  --secondary: 129 19% 92%; /* #e6ede7 */
+  --secondary-foreground: 152 17% 17%;
+
+  --muted: 129 19% 92%;
+  --muted-foreground: 143 7% 36%; /* #56635b */
+
+  --accent: 129 19% 92%;
+  --accent-foreground: 152 17% 17%;
+
+  --destructive: 0 65% 48%;
   --destructive-foreground: 0 0% 98%;
-  
-  /* Borders - Very subtle */
-  --border: 240 3.7% 15.9%;
-  --input: 240 3.7% 15.9%;
-  --ring: 240 4.9% 83.9%;
-  
-  /* Charts - Sophisticated palette */
-  --chart-1: 220 70% 50%;
-  --chart-2: 160 60% 45%;
-  --chart-3: 30 80% 55%;
-  --chart-4: 280 65% 60%;
-  --chart-5: 340 75% 55%;
+
+  --border: 111 11% 86%; /* #d9dfd8 */
+  --input: 111 11% 86%;
+  --ring: 154 27% 28%;
 }
 
 @layer base {
   * {
     @apply border-border;
   }
-  body {
-    @apply font-sans antialiased bg-background text-foreground;
-    background-image: 
-      radial-gradient(circle at 50% 0%, hsl(265, 40%, 10%, 0.3) 0%, transparent 50%),
-      radial-gradient(circle at 0% 50%, hsl(220, 40%, 10%, 0.2) 0%, transparent 40%);
-    position: relative;
-  }
-  
-  /* Noise Texture Implementation */
-  body::before {
-    content: "";
-    position: fixed;
-    top: 0;
-    left: 0;
-    width: 100%;
-    height: 100%;
-    background-image: url("data:image/svg+xml,%3Csvg viewBox='0 0 200 200' xmlns='http://www.w3.org/2000/svg'%3E%3Cfilter id='noiseFilter'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='0.65' numOctaves='3' stitchTiles='stitch'/%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url(%23noiseFilter)' opacity='0.04'/%3E%3C/svg%3E");
-    pointer-events: none;
-    z-index: 9999;
-    mix-blend-mode: overlay;
-    opacity: 0.7;
-  }
-  /* Smooth Scrolling */
   html {
     scroll-behavior: smooth;
+    background-color: #f7f6f2;
   }
-}
-
-@layer utilities {
-  .glass-card {
-    @apply bg-black/40 backdrop-blur-md border border-white/10 shadow-xl;
-  }
-  
-  .shimmer-btn {
-    position: relative;
-    overflow: hidden;
-  }
-  
-  .shimmer-btn::after {
-    content: '';
-    position: absolute;
-    top: 0;
-    left: -100%;
-    width: 50%;
-    height: 100%;
-    background: linear-gradient(
-      to right,
-      rgba(255, 255, 255, 0) 0%,
-      rgba(255, 255, 255, 0.3) 50%,
-      rgba(255, 255, 255, 0) 100%
-    );
-    transform: skewX(-25deg);
-    animation: shimmer 6s infinite;
-  }
-  
-  @keyframes shimmer {
-    0%, 100% { left: -100%; }
-    10%, 90% { left: 200%; } /* Pause between shimmers */
-  }
-  
-  .text-balance {
-    text-wrap: balance;
-  }
-  
-  .text-gradient {
-    @apply bg-clip-text text-transparent bg-gradient-to-r from-white via-gray-200 to-gray-400;
-  }
-  
-  .text-gradient-gold {
-    @apply bg-clip-text text-transparent bg-gradient-to-r from-[#FDB931] via-[#FFFFAC] to-[#D19F36];
+  body {
+    @apply font-sans antialiased bg-background text-foreground;
+    background-color: #f7f6f2;
+    color: #25342d;
   }
 }

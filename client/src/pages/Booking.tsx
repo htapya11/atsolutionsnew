@@ -1,49 +1,37 @@
-import { Navigation } from "@/components/Navigation";
+import { ArrowLeft, Check, Mail } from "lucide-react";
+import { Link } from "wouter";
 import { BookingForm } from "@/components/BookingForm";
-import { Footer } from "@/components/Footer";
-import { useLocation } from "wouter";
-import { motion } from "framer-motion";
+import "./Booking.css";
 
 export function Booking() {
-  const [location] = useLocation();
-
   return (
-    <div className="min-h-screen bg-background flex flex-col">
-      <Navigation />
-      <div className="flex-grow pt-32 pb-20 container mx-auto px-6 flex items-center justify-center">
-        <motion.div 
-          key={location}
-          initial={{ opacity: 0, y: 20 }}
-          animate={{ opacity: 1, y: 0 }}
-          transition={{ duration: 1.0, ease: "easeOut" }}
-          className="w-full grid grid-cols-1 lg:grid-cols-12 gap-12"
-        >
-          <div className="lg:col-span-5 text-white flex flex-col justify-center">
-            <h1 className="text-5xl md:text-6xl font-serif mb-6">Let's build something <span className="italic text-white/50">extraordinary</span>.</h1>
-            <p className="text-white/60 text-lg font-light mb-12 max-w-md">
-              Whether you need to automate a single workflow or architect a complete AI strategy, we are your partners in digital transformation.
-            </p>
-            
-            <div className="space-y-8">
-              <div>
-                <h3 className="text-sm font-mono uppercase tracking-widest text-white/60 mb-2">Office</h3>
-                <p className="text-xl">49 Kingston Run, North Brunswick, NJ, USA</p>
-              </div>
-              <div>
-                <h3 className="text-sm font-mono uppercase tracking-widest text-white/60 mb-2">Contact</h3>
-                <div className="flex flex-col gap-1">
-                  <p className="text-xl">hello@atsolutionsai.com</p>
-                </div>
-              </div>
-            </div>
+    <div className="at-discovery">
+      <title>Book a discovery call | A&T Solutions</title>
+      <meta name="description" content="Talk with A&T Solutions about reducing manual work in your commercial real estate firm's month-end close." />
+      <meta property="og:title" content="Book a discovery call | A&T Solutions" />
+      <meta property="og:description" content="Start with your current close process and explore where AI and custom software can help." />
+      <header className="dc-container">
+        <Link href="/" className="dc-logo" aria-label="A and T Solutions home"><span className="dc-mark">a<span>&</span>t</span><span className="dc-wordmark">A&T Solutions</span></Link>
+        <Link href="/" className="dc-back"><ArrowLeft aria-hidden="true" /> Back to home</Link>
+      </header>
+      <main className="dc-container">
+        <section aria-labelledby="dc-title">
+          <div className="dc-eyebrow">For commercial real estate investment firms</div>
+          <h1 id="dc-title">Let’s find where<br />your close<br /><span>gets held up.</span></h1>
+          <p className="dc-intro">Walk us through your month-end close. We’ll talk about the manual work, the bottlenecks, and where AI and custom software could help.</p>
+          <div className="dc-expect">
+            <h2>One conversation. A clearer picture.</h2>
+            <ul>
+              <li><Check aria-hidden="true" /><span>Talk directly with the people who build your software.</span></li>
+              <li><Check aria-hidden="true" /><span>Start with your current process, not a product demo.</span></li>
+              <li><Check aria-hidden="true" /><span>Explore what can change without replacing your ERP.</span></li>
+            </ul>
           </div>
-          
-          <div className="lg:col-span-7">
-            <BookingForm />
-          </div>
-        </motion.div>
-      </div>
-      <Footer />
+          <div className="dc-contact"><p>Prefer to reach out directly?</p><a href="mailto:hello@atsolutionsai.com"><Mail aria-hidden="true" />hello@atsolutionsai.com</a></div>
+        </section>
+        <BookingForm />
+      </main>
+      <footer className="dc-container"><span>© {new Date().getFullYear()} A&T Solutions</span><div>{["Privacy", "Security", "Terms"].map(label => <Link href={`/${label.toLowerCase()}`} key={label}>{label}</Link>)}</div></footer>
     </div>
   );
 }

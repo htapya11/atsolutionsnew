@@ -5,9 +5,9 @@ import { Button } from "@/components/ui/button";
 import { Form, FormControl, FormField, FormItem, FormLabel, FormMessage } from "@/components/ui/form";
 import { Input } from "@/components/ui/input";
 import { Textarea } from "@/components/ui/textarea";
-import { Select, SelectContent, SelectItem, SelectTrigger, SelectValue } from "@/components/ui/select";
 import { useToast } from "@/hooks/use-toast";
-import { motion } from "framer-motion";
+import { ArrowRight } from "lucide-react";
+import { Link } from "wouter";
 import { useState } from "react";
 
 const formSchema = z.object({
@@ -34,7 +34,6 @@ export function BookingForm() {
   async function onSubmit(values: z.infer<typeof formSchema>) {
     setIsSubmitting(true);
     try {
-      console.log("Submitting to Web3Forms...", values);
       const response = await fetch("https://api.web3forms.com/submit", {
         method: "POST",
         headers: {
@@ -49,9 +48,8 @@ export function BookingForm() {
       });
 
       const result = await response.json();
-      console.log("Web3Forms response:", result);
 
-      if (result.success) {
+      if (response.ok && result.success) {
         toast({
           title: "Request Sent",
           description: "We will review your inquiry and contact you shortly to schedule a consultation.",
@@ -67,7 +65,6 @@ export function BookingForm() {
               description: "Web3Forms blocks Replit preview links to prevent spam. This form will work correctly once you connect your custom domain.",
               duration: 6000,
             });
-            // Optional: simulate success for them to see the flow if they want
         } else {
             toast({
               title: "Submission Error",
@@ -89,25 +86,21 @@ export function BookingForm() {
   }
 
   return (
-    <div className="w-full max-w-2xl mx-auto p-8 md:p-12 glass-card rounded-none relative overflow-hidden">
-      <div className="absolute top-0 left-0 w-1 h-full bg-gradient-to-b from-white/50 to-transparent"></div>
-      
-      <div className="mb-8">
-        <h3 className="text-3xl font-serif text-white mb-2">Begin the Conversation</h3>
-        <p className="text-white/50">Share your vision. We'll help you build the infrastructure.</p>
-      </div>
+    <section className="dc-form-card" aria-labelledby="dc-form-heading">
+      <h2 id="dc-form-heading">Book a free discovery call</h2>
+      <p>Tell us a little about your team. We’ll follow up to find a time.</p>
 
       <Form {...form}>
-        <form onSubmit={form.handleSubmit(onSubmit)} className="space-y-6">
-          <div className="grid grid-cols-1 md:grid-cols-2 gap-6">
+        <form onSubmit={form.handleSubmit(onSubmit)} aria-busy={isSubmitting}>
+          <div className="dc-field-row">
             <FormField
               control={form.control}
               name="name"
               render={({ field }) => (
                 <FormItem>
-                  <FormLabel className="text-white/70">Name</FormLabel>
+                  <FormLabel>Your name</FormLabel>
                   <FormControl>
-                    <Input placeholder="John Doe" {...field} className="bg-white/5 border-white/10 text-white focus:border-white/30 h-12 rounded-none" />
+                    <Input placeholder="Full name" autoComplete="name" {...field} />
                   </FormControl>
                   <FormMessage />
                 </FormItem>
@@ -118,9 +111,9 @@ export function BookingForm() {
               name="company"
               render={({ field }) => (
                 <FormItem>
-                  <FormLabel className="text-white/70">Company</FormLabel>
+                  <FormLabel>Company</FormLabel>
                   <FormControl>
-                    <Input placeholder="Acme Corp" {...field} className="bg-white/5 border-white/10 text-white focus:border-white/30 h-12 rounded-none" />
+                    <Input placeholder="Your firm" autoComplete="organization" {...field} />
                   </FormControl>
                   <FormMessage />
                 </FormItem>
@@ -133,9 +126,9 @@ export function BookingForm() {
             name="email"
             render={({ field }) => (
               <FormItem>
-                <FormLabel className="text-white/70">Email</FormLabel>
+                <FormLabel>Work email</FormLabel>
                 <FormControl>
-                  <Input placeholder="john@example.com" {...field} className="bg-white/5 border-white/10 text-white focus:border-white/30 h-12 rounded-none" />
+                  <Input type="email" autoComplete="email" placeholder="you@yourfirm.com" {...field} />
                 </FormControl>
                 <FormMessage />
               </FormItem>
@@ -147,11 +140,10 @@ export function BookingForm() {
             name="message"
             render={({ field }) => (
               <FormItem>
-                <FormLabel className="text-white/70">Project Details</FormLabel>
+                <FormLabel>What’s slowing down your close?</FormLabel>
                 <FormControl>
                   <Textarea 
-                    placeholder="Tell us about your current challenges..." 
-                    className="bg-white/5 border-white/10 text-white focus:border-white/30 min-h-[120px] rounded-none resize-none" 
+                    placeholder="Tell us about your process, the tools you use, and where the manual work adds up."
                     {...field} 
                   />
                 </FormControl>
@@ -160,11 +152,12 @@ export function BookingForm() {
             )}
           />
 
-          <Button type="submit" disabled={isSubmitting} className="w-full bg-white text-black hover:bg-gray-200 h-12 rounded-none text-base font-medium transition-all mt-4">
-            {isSubmitting ? "Sending..." : "Submit Inquiry"}
+          <Button type="submit" disabled={isSubmitting} className="dc-submit">
+            {isSubmitting ? "Sending..." : "Request a discovery call"} <ArrowRight aria-hidden="true" />
           </Button>
+          <p className="dc-form-note">Free discovery call. No commitment.<br />By contacting us, you agree to our <Link href="/privacy">Privacy Policy</Link>.</p>
         </form>
       </Form>
-    </div>
+    </section>
   );
 }

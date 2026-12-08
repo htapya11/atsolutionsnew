@@ -3,29 +3,49 @@ import { queryClient } from "./lib/queryClient";
 import { QueryClientProvider } from "@tanstack/react-query";
 import { Toaster } from "@/components/ui/toaster";
 import { TooltipProvider } from "@/components/ui/tooltip";
-import NotFound from "@/pages/not-found";
+import { lazy, Suspense } from "react";
 import { Home } from "@/pages/Home";
-import { Booking } from "@/pages/Booking";
-import { Articles } from "@/pages/Articles";
-import { Privacy } from "@/pages/Privacy";
-import { Security } from "@/pages/Security";
-import { TermsOfService } from "@/pages/TermsOfService";
+
+// Secondary pages are split into their own chunks so the homepage loads only what it needs.
+const Booking = lazy(() =>
+  import("@/pages/Booking").then((m) => ({ default: m.Booking })),
+);
+const Articles = lazy(() =>
+  import("@/pages/Articles").then((m) => ({ default: m.Articles })),
+);
+const Privacy = lazy(() =>
+  import("@/pages/Privacy").then((m) => ({ default: m.Privacy })),
+);
+const Security = lazy(() =>
+  import("@/pages/Security").then((m) => ({ default: m.Security })),
+);
+const TermsOfService = lazy(() =>
+  import("@/pages/TermsOfService").then((m) => ({ default: m.TermsOfService })),
+);
+const NotFound = lazy(() => import("@/pages/not-found"));
 import { ScrollToTop } from "@/components/ScrollToTop";
 
 function Router() {
   return (
     <>
       <ScrollToTop />
-      <Switch>
-        <Route path="/" component={Home} />
-        <Route path="/book" component={Booking} />
-        <Route path="/articles" component={Articles} />
-        <Route path="/privacy" component={Privacy} />
-        <Route path="/security" component={Security} />
-        <Route path="/terms" component={TermsOfService} />
-        <Route path="/solutions" component={Home} /> {/* For now, route back to home anchor in real app */}
-        <Route component={NotFound} />
-      </Switch>
+      <Suspense
+        fallback={
+          <div style={{ minHeight: "100dvh", background: "#f7f6f2" }} />
+        }
+      >
+        <Switch>
+          <Route path="/" component={Home} />
+          <Route path="/book" component={Booking} />
+          <Route path="/articles" component={Articles} />
+          <Route path="/privacy" component={Privacy} />
+          <Route path="/security" component={Security} />
+          <Route path="/terms" component={TermsOfService} />
+          <Route path="/solutions" component={Home} />{" "}
+          {/* For now, route back to home anchor in real app */}
+          <Route component={NotFound} />
+        </Switch>
+      </Suspense>
     </>
   );
 }
