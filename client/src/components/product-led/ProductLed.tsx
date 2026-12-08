@@ -145,14 +145,15 @@ export function ProductLed() {
                 <span>2</span> BUILD
               </div>
               <h3>
-                Implement AI and custom
+                We build AI software
                 <br />
-                software that cuts your close
+                that cuts your close
               </h3>
               <p>
-                We turn what we learned into software built for your workflow. It handles
-                reconciliations, data pulls and prep work, so your close takes days instead of
-                weeks.
+                We turn what we learned into software built for your workflow. It handles close
+                work such as bank reconciliations, tenant ledgers and AR, accruals, CAM and recovery
+                prep, property financial packages and variance commentary, so your close takes days
+                instead of weeks.
               </p>
             </article>
           </div>
@@ -171,8 +172,8 @@ export function ProductLed() {
               <h2 id="ac-results-heading">Already running at a real estate firm</h2>
               <p>
                 We work with a Chicago real estate company that owns neighborhood shopping centers.
-                We sat with their accounting team, learned how their close actually runs in Yardi,
-                and built software their team uses every month.
+                We sat with their accounting team, learned how their bank reconciliation actually
+                runs in Yardi, and built software that saves their team 20 hours every month.
               </p>
             </div>
             <figure
