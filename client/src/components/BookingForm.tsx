@@ -87,7 +87,7 @@ export function BookingForm() {
 
   return (
     <section className="dc-form-card" aria-labelledby="dc-form-heading">
-      <h2 id="dc-form-heading">Book a free discovery call</h2>
+      <h2 id="dc-form-heading">Get a free assessment</h2>
       <p>Tell us a little about your team. We’ll follow up to find a time.</p>
 
       <Form {...form}>
@@ -153,9 +153,9 @@ export function BookingForm() {
           />
 
           <Button type="submit" disabled={isSubmitting} className="dc-submit">
-            {isSubmitting ? "Sending..." : "Request a discovery call"} <ArrowRight aria-hidden="true" />
+            {isSubmitting ? "Sending..." : "Request a free assessment"} <ArrowRight aria-hidden="true" />
           </Button>
-          <p className="dc-form-note">Free discovery call. No commitment.<br />By contacting us, you agree to our <Link href="/privacy">Privacy Policy</Link>.</p>
+          <p className="dc-form-note">Free assessment. No commitment.<br />By contacting us, you agree to our <Link href="/privacy">Privacy Policy</Link>.</p>
         </form>
       </Form>
     </section>

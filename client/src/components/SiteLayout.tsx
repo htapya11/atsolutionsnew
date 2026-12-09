@@ -33,7 +33,7 @@ export function SiteLayout({ children, showBookCta = false }: SiteLayoutProps) {
           </Link>
           {showBookCta && (
             <Link href="/book" className="at-cta-btn">
-              Book a discovery call
+              Get a free assessment
             </Link>
           )}
         </div>

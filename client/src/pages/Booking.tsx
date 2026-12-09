@@ -6,9 +6,9 @@ import "./Booking.css";
 export function Booking() {
   return (
     <div className="at-discovery">
-      <title>Book a discovery call | A&T Solutions</title>
+      <title>Get a free assessment | A&T Solutions</title>
       <meta name="description" content="Talk with A&T Solutions about reducing manual work in your commercial real estate firm's month-end close." />
-      <meta property="og:title" content="Book a discovery call | A&T Solutions" />
+      <meta property="og:title" content="Get a free assessment | A&T Solutions" />
       <meta property="og:description" content="Start with your current close process and explore where AI and custom software can help." />
       <header className="dc-container">
         <Link href="/" className="dc-logo" aria-label="A and T Solutions home"><span className="dc-mark">a<span>&</span>t</span><span className="dc-wordmark">A&T Solutions</span></Link>
@@ -18,7 +18,7 @@ export function Booking() {
         <section aria-labelledby="dc-title">
           <div className="dc-eyebrow">For commercial real estate investment firms</div>
           <h1 id="dc-title">Let’s find where<br />your close<br /><span>gets held up.</span></h1>
-          <p className="dc-intro">Walk us through your month-end close. We’ll talk about the manual work, the bottlenecks, and where AI and custom software could help.</p>
+          <p className="dc-intro">Walk us through your month-end close. We’ll figure out how long it takes today and how many hours AI and automation could save your team.</p>
           <div className="dc-expect">
             <h2>One conversation. A clearer picture.</h2>
             <ul>

@@ -23,7 +23,7 @@ const team = [
 function BookLink({ compact = false, light = false }: { compact?: boolean; light?: boolean }) {
   return (
     <Link className="ac-button" href="/book">
-      {compact ? "Book a discovery call" : "Book a free discovery call"}
+      Get a free assessment
       {!compact && (light ? <ArrowUpRight aria-hidden="true" /> : <ArrowRight aria-hidden="true" />)}
     </Link>
   );
@@ -34,7 +34,7 @@ export function ProductLed() {
 
   return (
     <div className="at-close" id="top">
-      <title>A&T Solutions | Cut month-end close from 3 weeks to 3 days</title>
+      <title>A&T Solutions | Save your accounting team 20+ hours per property, every close</title>
       <meta
         name="description"
         content="AI and custom software for commercial real estate investment firms that takes manual month-end close work off your accounting team's plate."
@@ -83,13 +83,15 @@ export function ProductLed() {
           <div className="ac-hero-copy">
             <div className="ac-eyebrow">For commercial real estate investment firms</div>
             <h1 id="ac-hero-heading">
-              Cut month-end
-              <br />
-              close from <span>3 weeks to 3 days.</span>
+              Save your accounting team <span>20+ hours per property,</span> every month-end close.
             </h1>
+            <p className="ac-hero-note">
+              Estimate based on our assessment of a commercial real estate firm’s month-end close.
+              Results vary by portfolio.
+            </p>
             <p>
-              We interview your team to learn how your close runs, then build AI and custom software
-              that takes the manual work off your team’s plate.
+              We interview your team to learn how long your close takes and where the hours go, then
+              build AI and custom software that takes the manual work off your team’s plate.
             </p>
             <div className="ac-hero-actions">
               <BookLink />
@@ -97,25 +99,38 @@ export function ProductLed() {
                 See how it works <ArrowRight aria-hidden="true" />
               </a>
             </div>
+            <ul className="ac-trust">
+              <li>
+                <Check aria-hidden="true" />
+                Your team reviews and approves everything before it posts.
+              </li>
+              <li>
+                <Check aria-hidden="true" />
+                We work with Yardi, MRI, AppFolio and others, across every entity.
+              </li>
+            </ul>
           </div>
           <figure
             className="ac-comparison"
-            aria-label="Month-end close comparison: typical close duration approximately 21 days, with A and T Solutions 3 days, giving 18 days back to your team every month."
+            aria-label="Hours back every month-end close: 20 or more hours for 1 property, 100 or more for 5 properties, 200 or more for 10 properties."
           >
-            <figcaption>Your month-end close</figcaption>
-            <div className="ac-bar-label">
-              <span>Typical close duration</span>
-              <strong>~21 days</strong>
-            </div>
-            <div className="ac-bar" aria-hidden="true" />
-            <div className="ac-bar-label ac-bar-label--green">
-              <span>With A&T Solutions</span>
-              <strong>3 days</strong>
-            </div>
-            <div className="ac-bar ac-bar--short" aria-hidden="true" />
+            <figcaption>Hours back every month-end close</figcaption>
+            {[
+              ["1 property", "20+ hrs", "10%"],
+              ["5 properties", "100+ hrs", "50%"],
+              ["10 properties", "200+ hrs", "100%"],
+            ].map(([label, hours, width], i) => (
+              <div className="ac-hours-row" key={label}>
+                <div className={`ac-bar-label${i === 2 ? " ac-bar-label--green" : ""}`}>
+                  <span>{label}</span>
+                  <strong>{hours}</strong>
+                </div>
+                <div className={`ac-bar ac-bar--hours${i === 2 ? "" : " ac-bar--hours-muted"}`} style={{ width }} aria-hidden="true" />
+              </div>
+            ))}
             <div className="ac-time-back">
-              <strong>18 days</strong>
-              <span>back to your team every month</span>
+              <strong>20+ hours</strong>
+              <span>saved per property, every close</span>
             </div>
           </figure>
         </section>
@@ -136,8 +151,9 @@ export function ProductLed() {
                 your team
               </h3>
               <p>
-                We talk with the finance and accounting people who run your close. We map every
-                step, find where the manual work piles up, and see what’s holding up sign-off.
+                We talk with the finance and accounting people who run your close. We measure how
+                long each step takes, find where the manual hours pile up, and estimate how many
+                hours AI and automation can save.
               </p>
             </article>
             <article className="ac-step ac-step--build">
@@ -152,16 +168,15 @@ export function ProductLed() {
               <p>
                 We turn what we learned into software built for your workflow. It handles close
                 work such as bank reconciliations, tenant ledgers and AR, accruals, CAM and recovery
-                prep, property financial packages and variance commentary, so your close takes days
-                instead of weeks.
+                prep, property financial packages and variance commentary, so your team gets those
+                hours back every month.
               </p>
             </article>
           </div>
           <p className="ac-approval">
             <Check aria-hidden="true" />
             <span>
-              Your current software stays. Your team reviews and approves everything before it
-              posts.
+              Your current software stays. No ERP to replace.
             </span>
           </p>
         </section>
@@ -169,7 +184,7 @@ export function ProductLed() {
         <section className="ac-results" id="results" aria-labelledby="ac-results-heading">
           <div className="ac-container ac-results-grid">
             <div className="ac-section-heading">
-              <h2 id="ac-results-heading">Already running at a real estate firm</h2>
+              <h2 id="ac-results-heading">Past Results</h2>
               <p>
                 We work with a Chicago real estate company that owns neighborhood shopping centers.
                 We sat with their accounting team, learned how their bank reconciliation actually
@@ -241,8 +256,8 @@ export function ProductLed() {
         </section>
 
         <section className="ac-final ac-container" aria-labelledby="ac-final-heading">
-          <h2 id="ac-final-heading">How long does your close take today?</h2>
-          <p>Book a free discovery call. We’ll show you where the days are going.</p>
+          <h2 id="ac-final-heading">How many hours does your close take today?</h2>
+          <p>Get a free assessment. We’ll show you where the hours are going and how many we can save.</p>
           <BookLink light />
           <small className="ac-final-note">No commitment. Start with one conversation.</small>
         </section>

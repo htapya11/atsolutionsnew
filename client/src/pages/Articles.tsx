@@ -67,10 +67,10 @@ export function Articles() {
         <section className="at-doc-contact" aria-labelledby="articles-cta">
           <div>
             <h2 id="articles-cta">Want to talk through your close process?</h2>
-            <p>Book a free discovery call and we’ll walk through where the manual work adds up.</p>
+            <p>Get a free assessment and we’ll walk through where the manual work adds up.</p>
           </div>
           <Link href="/book" className="at-cta-btn">
-            Book a free discovery call <ArrowRight aria-hidden="true" />
+            Get a free assessment <ArrowRight aria-hidden="true" />
           </Link>
         </section>
       </article>

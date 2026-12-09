@@ -22,7 +22,7 @@ export default function NotFound() {
             We couldn’t find that page.
           </h1>
           <p style={{ marginBottom: 28 }}>
-            The link may be outdated or moved. Head back to the homepage or book a discovery call
+            The link may be outdated or moved. Head back to the homepage or get a free assessment
             directly.
           </p>
           <div style={{ display: "flex", gap: 16, justifyContent: "center", flexWrap: "wrap" }}>
@@ -39,7 +39,7 @@ export default function NotFound() {
                 background: "var(--cream)",
               }}
             >
-              Book a discovery call
+              Get a free assessment
             </Link>
           </div>
         </div>
