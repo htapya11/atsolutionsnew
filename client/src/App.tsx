@@ -1,9 +1,10 @@
-import { Switch, Route } from "wouter";
+import { Switch, Route, Router as WouterRouter } from "wouter";
 import { queryClient } from "./lib/queryClient";
 import { QueryClientProvider } from "@tanstack/react-query";
 import { Toaster } from "@/components/ui/toaster";
 import { TooltipProvider } from "@/components/ui/tooltip";
 import { lazy, Suspense } from "react";
+import { RouteMeta } from "@/components/RouteMeta";
 import { Home } from "@/pages/Home";
 
 // Secondary pages are split into their own chunks so the homepage loads only what it needs.
@@ -29,6 +30,7 @@ function Router() {
   return (
     <>
       <ScrollToTop />
+      <RouteMeta />
       <Suspense
         fallback={
           <div style={{ minHeight: "100dvh", background: "#f7f6f2" }} />
@@ -50,12 +52,14 @@ function Router() {
   );
 }
 
-function App() {
+function App({ ssrPath }: { ssrPath?: string }) {
   return (
     <QueryClientProvider client={queryClient}>
       <TooltipProvider>
         <Toaster />
-        <Router />
+        <WouterRouter ssrPath={ssrPath}>
+          <Router />
+        </WouterRouter>
       </TooltipProvider>
     </QueryClientProvider>
   );

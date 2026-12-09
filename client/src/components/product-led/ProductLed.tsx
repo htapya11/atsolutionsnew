@@ -34,11 +34,6 @@ export function ProductLed() {
 
   return (
     <div className="at-close" id="top">
-      <title>A&T Solutions | Save your accounting team 23 hours per property, every close</title>
-      <meta
-        name="description"
-        content="AI and custom software for commercial real estate investment firms that takes manual month-end close work off your accounting team's plate."
-      />
 
       <header className="ac-nav ac-container">
         <a className="ac-logo" href="#top" aria-label="A and T Solutions home">

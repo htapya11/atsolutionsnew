@@ -5,7 +5,6 @@ import { SiteLayout } from "@/components/SiteLayout";
 export default function NotFound() {
   return (
     <SiteLayout>
-      <title>Page Not Found | A&T Solutions</title>
       <section className="at-doc" style={{ paddingBlock: "96px 112px" }}>
         <div className="at-doc-card" style={{ maxWidth: 560, marginInline: "auto", textAlign: "center" }}>
           <div className="at-eyebrow" style={{ justifyContent: "center" }}>

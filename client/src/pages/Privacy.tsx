@@ -27,16 +27,6 @@ const rightsItems = [
 export function Privacy() {
   return (
     <SiteLayout>
-      <title>Privacy Policy | A&T Solutions</title>
-      <meta
-        name="description"
-        content="How A&T AI Solutions LLC collects, uses, and protects your information."
-      />
-      <meta property="og:title" content="Privacy Policy | A&T Solutions" />
-      <meta
-        property="og:description"
-        content="How A&T AI Solutions LLC collects, uses, and protects your information."
-      />
 
       <article className="at-doc">
         <div className="at-doc-header">

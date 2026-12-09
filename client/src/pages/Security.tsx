@@ -43,16 +43,6 @@ const securityMeasures = [
 export function Security() {
   return (
     <SiteLayout>
-      <title>Security & Data Processing | A&T Solutions</title>
-      <meta
-        name="description"
-        content="Security practices and Data Processing Agreement for A&T AI Solutions LLC."
-      />
-      <meta property="og:title" content="Security & Data Processing | A&T Solutions" />
-      <meta
-        property="og:description"
-        content="Security practices and Data Processing Agreement for A&T AI Solutions LLC."
-      />
 
       <article className="at-doc">
         <div className="at-doc-header">

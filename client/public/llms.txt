@@ -1,0 +1,36 @@
+# A&T Solutions
+
+> A&T Solutions (A&T AI Solutions LLC) builds AI and custom software for commercial real estate investment firms. We cut the hours accounting teams spend on the month-end close. Our estimate is about 23 hours saved per property, every month-end close. That estimate comes from our assessment of a commercial real estate firm's close, and results vary by portfolio.
+
+## What we do
+
+- We interview your finance and accounting team to measure how long each step of the month-end close takes and where the manual hours pile up.
+- We then build AI and custom software for your workflow. It handles close work such as bank reconciliations, tenant ledgers and AR, accruals, CAM and recovery prep, property financial packages and variance commentary.
+- Your current software stays. There is no ERP to replace. We work with Yardi, MRI, AppFolio and others, across every entity.
+- Your team reviews and approves everything before it posts.
+
+## Who it's for
+
+Commercial real estate investment firms and their accounting teams, especially firms with many properties and entities.
+
+## Past results
+
+We work with a Chicago real estate company that owns neighborhood shopping centers. We learned how their bank reconciliation runs in Yardi and built software that saves their team 20 hours every month.
+
+## Team
+
+- Saif Abbas, Co-Founder & Co-Owner. Experience in AI, data, and financial workflows at Replit, BBH Advisory, and Andrena.
+- Huzefa Tapya, Co-Founder & Co-Owner. Experience building AI systems and internal tools at Walmart Global Tech, Johnson & Johnson, and Atlassian.
+
+## Pages
+
+- [Home](https://atsolutionsai.com/): How we save accounting teams hours on the month-end close
+- [Get a free assessment](https://atsolutionsai.com/book): Request a free assessment of your month-end close
+- [Notes & Articles](https://atsolutionsai.com/articles): Notes on real estate accounting workflows
+- [Security & Data Processing](https://atsolutionsai.com/security)
+- [Privacy Policy](https://atsolutionsai.com/privacy)
+- [Terms of Service](https://atsolutionsai.com/terms)
+
+## Contact
+
+hello@atsolutionsai.com

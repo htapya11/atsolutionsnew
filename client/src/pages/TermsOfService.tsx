@@ -37,16 +37,6 @@ const sections = [
 export function TermsOfService() {
   return (
     <SiteLayout>
-      <title>Terms of Service | A&T Solutions</title>
-      <meta
-        name="description"
-        content="Terms of Service for A&T AI Solutions LLC."
-      />
-      <meta property="og:title" content="Terms of Service | A&T Solutions" />
-      <meta
-        property="og:description"
-        content="Terms of Service for A&T AI Solutions LLC."
-      />
 
       <article className="at-doc">
         <div className="at-doc-header">

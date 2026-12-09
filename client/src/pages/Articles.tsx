@@ -26,16 +26,6 @@ const upcomingNotes = [
 export function Articles() {
   return (
     <SiteLayout showBookCta>
-      <title>Notes & Articles | A&T Solutions</title>
-      <meta
-        name="description"
-        content="Practical notes from A&T Solutions on cutting month-end close time for commercial real estate investment firms."
-      />
-      <meta property="og:title" content="Notes & Articles | A&T Solutions" />
-      <meta
-        property="og:description"
-        content="Practical notes from A&T Solutions on cutting month-end close time for commercial real estate investment firms."
-      />
 
       <article className="at-doc">
         <div className="at-doc-header">

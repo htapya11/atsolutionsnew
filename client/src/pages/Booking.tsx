@@ -6,10 +6,6 @@ import "./Booking.css";
 export function Booking() {
   return (
     <div className="at-discovery">
-      <title>Get a free assessment | A&T Solutions</title>
-      <meta name="description" content="Talk with A&T Solutions about reducing manual work in your commercial real estate firm's month-end close." />
-      <meta property="og:title" content="Get a free assessment | A&T Solutions" />
-      <meta property="og:description" content="Start with your current close process and explore where AI and custom software can help." />
       <header className="dc-container">
         <Link href="/" className="dc-logo" aria-label="A and T Solutions home"><span className="dc-mark">a<span>&</span>t</span><span className="dc-wordmark">A&T Solutions</span></Link>
         <Link href="/" className="dc-back"><ArrowLeft aria-hidden="true" /> Back to home</Link>
