@@ -34,7 +34,7 @@ export function ProductLed() {
 
   return (
     <div className="at-close" id="top">
-      <title>A&T Solutions | Save your accounting team 20+ hours per property, every close</title>
+      <title>A&T Solutions | Save your accounting team 23 hours per property, every close</title>
       <meta
         name="description"
         content="AI and custom software for commercial real estate investment firms that takes manual month-end close work off your accounting team's plate."
@@ -83,7 +83,7 @@ export function ProductLed() {
           <div className="ac-hero-copy">
             <div className="ac-eyebrow">For commercial real estate investment firms</div>
             <h1 id="ac-hero-heading">
-              Save your accounting team <span>20+ hours per property,</span> every month-end close.
+              Save your accounting team <span>23 hours per property,</span> every month-end close.
             </h1>
             <p className="ac-hero-note">
               Estimate based on our assessment of a commercial real estate firm’s month-end close.
@@ -112,13 +112,13 @@ export function ProductLed() {
           </div>
           <figure
             className="ac-comparison"
-            aria-label="Hours back every month-end close: 20 or more hours for 1 property, 100 or more for 5 properties, 200 or more for 10 properties."
+            aria-label="Hours back every month-end close: 23 hours for 1 property, 115 hours for 5 properties, 230 hours for 10 properties."
           >
             <figcaption>Hours back every month-end close</figcaption>
             {[
-              ["1 property", "20+ hrs", "10%"],
-              ["5 properties", "100+ hrs", "50%"],
-              ["10 properties", "200+ hrs", "100%"],
+              ["1 property", "23 hrs", "10%"],
+              ["5 properties", "115 hrs", "50%"],
+              ["10 properties", "230 hrs", "100%"],
             ].map(([label, hours, width], i) => (
               <div className="ac-hours-row" key={label}>
                 <div className={`ac-bar-label${i === 2 ? " ac-bar-label--green" : ""}`}>
@@ -129,7 +129,7 @@ export function ProductLed() {
               </div>
             ))}
             <div className="ac-time-back">
-              <strong>20+ hours</strong>
+              <strong>23 hours</strong>
               <span>saved per property, every close</span>
             </div>
           </figure>
