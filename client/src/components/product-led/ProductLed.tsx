@@ -1,4 +1,4 @@
-import { useState } from "react";
+import { useRef, useState } from "react";
 import { ArrowDown, ArrowRight, ArrowUpRight, Check, FileText, Menu, Sparkles, X } from "lucide-react";
 import { Link } from "wouter";
 import saifPortrait from "@assets/saif_no_bg.webp";
@@ -26,6 +26,40 @@ function BookLink({ compact = false, light = false }: { compact?: boolean; light
       Get a free assessment
       {!compact && (light ? <ArrowUpRight aria-hidden="true" /> : <ArrowRight aria-hidden="true" />)}
     </Link>
+  );
+}
+
+function HeroVideo() {
+  const videoRef = useRef<HTMLVideoElement>(null);
+  const [started, setStarted] = useState(false);
+
+  return (
+    <figure className="ac-video-card">
+      <div className="ac-video-wrap">
+        <video
+          ref={videoRef}
+          className="ac-video"
+          preload="none"
+          controls={started}
+          playsInline
+        >
+          <source src="/videos/at-solutions-demo.mp4" type="video/mp4" />
+        </video>
+        {!started && (
+          <button
+            type="button"
+            className="ac-video-poster"
+            aria-label="Play video: watch the overview, 53 seconds"
+            onClick={() => {
+              setStarted(true);
+              videoRef.current?.play();
+            }}
+          >
+            <img src="/videos/at-solutions-demo-poster.webp" alt="" width={1280} height={720} />
+          </button>
+        )}
+      </div>
+    </figure>
   );
 }
 
@@ -88,46 +122,10 @@ export function ProductLed() {
               We interview your team to learn how long your close takes and where the hours go, then
               build AI and custom software that takes the manual work off your team’s plate.
             </p>
-            <div className="ac-hero-actions">
-              <BookLink />
-              <a href="#how" className="ac-text-link">
-                See how it works <ArrowRight aria-hidden="true" />
-              </a>
-            </div>
-            <ul className="ac-trust">
-              <li>
-                <Check aria-hidden="true" />
-                Your team reviews and approves everything before it posts.
-              </li>
-              <li>
-                <Check aria-hidden="true" />
-                We work with Yardi, MRI, AppFolio and others, across every entity.
-              </li>
-            </ul>
           </div>
-          <figure
-            className="ac-comparison"
-            aria-label="Hours back every month-end close: 23 hours for 1 property, 115 hours for 5 properties, 230 hours for 10 properties."
-          >
-            <figcaption>Hours back every month-end close</figcaption>
-            {[
-              ["1 property", "23 hrs", "10%"],
-              ["5 properties", "115 hrs", "50%"],
-              ["10 properties", "230 hrs", "100%"],
-            ].map(([label, hours, width], i) => (
-              <div className="ac-hours-row" key={label}>
-                <div className={`ac-bar-label${i === 2 ? " ac-bar-label--green" : ""}`}>
-                  <span>{label}</span>
-                  <strong>{hours}</strong>
-                </div>
-                <div className={`ac-bar ac-bar--hours${i === 2 ? "" : " ac-bar--hours-muted"}`} style={{ width }} aria-hidden="true" />
-              </div>
-            ))}
-            <div className="ac-time-back">
-              <strong>23 hours</strong>
-              <span>saved per property, every close</span>
-            </div>
-          </figure>
+          <div className="ac-hero-video">
+            <HeroVideo />
+          </div>
         </section>
 
         <section className="ac-how ac-container" id="how" aria-labelledby="ac-how-heading">
@@ -168,12 +166,20 @@ export function ProductLed() {
               </p>
             </article>
           </div>
-          <p className="ac-approval">
-            <Check aria-hidden="true" />
-            <span>
+          <ul className="ac-how-trust">
+            <li>
+              <Check aria-hidden="true" />
               Your current software stays. No ERP to replace.
-            </span>
-          </p>
+            </li>
+            <li>
+              <Check aria-hidden="true" />
+              Your team reviews and approves everything before it posts.
+            </li>
+            <li>
+              <Check aria-hidden="true" />
+              We work with Yardi, MRI, AppFolio and others, across every entity.
+            </li>
+          </ul>
         </section>
 
         <section className="ac-results" id="results" aria-labelledby="ac-results-heading">
